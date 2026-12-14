@@ -1,38 +1,27 @@
 "use client";
 
-import FeaturedProject from "@/components/projects/FeaturedProjectCard";
-import ProjectCard from "@/components/projects/ProjectCard";
-
+import ProjectShowcaseCarousel from "@/components/projects/ProjectShowcaseCarousel";
 import { projects } from "@/data/projects";
 
 export default function ProjectGrid() {
   const sortedProjects = [...projects].sort(
-    (a, b) => a.displayOrder - b.displayOrder
+    (a, b) => a.displayOrder - b.displayOrder,
   );
 
-  const [featuredProject, ...otherProjects] =
-    sortedProjects;
+  const featuredIndex = sortedProjects.findIndex((project) => project.featured);
+
+  if (sortedProjects.length === 0) {
+    return (
+      <p className="text-[var(--muted-foreground)]">
+        No projects are available to display.
+      </p>
+    );
+  }
 
   return (
-    <>
-      <FeaturedProject project={featuredProject} />
-
-      {otherProjects.length > 0 && (
-        <>
-          <h2 className="mb-8 text-3xl font-bold">
-            Additional Projects
-          </h2>
-
-          <div className="grid gap-8 md:grid-cols-2">
-            {otherProjects.map((project) => (
-              <ProjectCard
-                key={project.id}
-                project={project}
-              />
-            ))}
-          </div>
-        </>
-      )}
-    </>
+    <ProjectShowcaseCarousel
+      projects={sortedProjects}
+      initialIndex={Math.max(0, featuredIndex)}
+    />
   );
 }

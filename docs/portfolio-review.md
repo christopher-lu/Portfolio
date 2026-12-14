@@ -288,3 +288,49 @@ Checkpoint 3/4 after confirming they have no remaining references.
 Review all accent-filled components in both themes.
 Verify focus indicators, links, button states, and readable contrast.
 Remove unused legacy About and Contact components in Checkpoint 3/4.
+
+## Projects Showcase Carousel
+
+### Checkpoint 2/4 Decision
+
+Replace the large featured project plus additional card grid on /projects
+with a centered, manually controlled showcase carousel.
+
+### Design
+
+- The first featured project is selected by default.
+- The active project is visually prominent and centered.
+- Adjacent project previews are visible on desktop.
+- Mobile displays a single active project at a time.
+- Selecting adjacent previews changes the active project.
+- Case-study navigation remains the primary action.
+- Public Demo links retain their existing destinations.
+- Do not duplicate long technical descriptions and technology lists.
+
+### Interaction and Accessibility
+
+- Previous and next controls are explicitly labeled.
+- Left and right arrow keys are supported.
+- Horizontal touch swipes navigate between projects.
+- All project selection changes are announced with a live status.
+- No autoplay or forced scrolling.
+- Honor prefers-reduced-motion.
+- Keep selected case studies reachable without using the carousel.
+- No new carousel or animation dependency.
+
+### Content Protection
+
+- Do not change project registry data.
+- Do not alter DIDT screenshots, demo files, or release-specific copy.
+- Preserve the current DIDT Demo anchor and current recording.
+- Integrate verified newer DIDT content only during the final release stage.
+
+### Remaining Verification
+
+- Desktop: centered item, side previews, and animated transitions.
+- Mobile: swipe, controls, touch targets, and no horizontal overflow.
+- Keyboard: focus order, selection, activation, and announcements.
+- Light and dark mode: readability and contrast.
+- Reduced motion: instantaneous carousel changes.
+- Project count edge cases: zero, one, two, and several projects.
+- Browser QA and regression tests before production release.
