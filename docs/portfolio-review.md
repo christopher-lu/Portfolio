@@ -387,3 +387,73 @@ Experience technology labels use soft, full-radius capsules.
 - Preserve all original technology entries.
 
 Review this treatment before reusing it in Skills and case studies.
+
+## Skills Index
+
+### Checkpoint 3/4 Decision
+
+Replace the repeated Skills category-card grid with an editorial
+technical index.
+
+### Layout
+
+- Desktop: sticky category index on the left.
+- Desktop: all technology categories in a continuous reading column.
+- Mobile: a compact, labeled category-jump control.
+- Keep every category present in the document.
+- Use semantic sections and meaningful headings.
+- Avoid category cards, marquees, autoplay, and decorative motion.
+
+### Navigation
+
+- Selecting a desktop category navigates to its section.
+- The desktop active category follows natural page scrolling.
+- Mobile selection and Go navigate to the selected section.
+- Keyboard focus is preserved during programmatic navigation.
+- Respect prefers-reduced-motion.
+- Categories remain available without hiding content.
+
+### Technology Capsules
+
+- Reuse the theme-aware technology capsule tokens.
+- Preserve authentic icons and existing technology names.
+- Use the centralized registry for all links.
+- Linked technologies open their registered website in a new tab.
+- Non-linked technologies remain non-interactive.
+- Provide visible keyboard focus and restrained hover feedback.
+- Preserve existing TechBadge behavior outside the Skills page.
+
+### Content Integrity
+
+- Do not change lib/technologies.ts.
+- Do not remove technologies or categories.
+- Do not invent skill levels or proficiency ratings.
+- Do not add third-party dependencies.
+
+### Verification
+
+- All categories and technologies rendered.
+- Sticky category index and scroll tracking on desktop.
+- Mobile jump selection and focus behavior.
+- Keyboard navigation and external links.
+- Light and dark theme capsule contrast.
+- Reduced motion, 200% zoom, and narrow viewports.
+- No horizontal overflow.
+- No unintended changes to Experience or project technology labels.
+
+### Skills Responsive Navigation Refinement
+
+- Replace the mobile native select and Go button with a
+  compact category disclosure menu.
+- Apply the same responsive control at enlarged desktop zoom
+  when the layout collapses below the desktop breakpoint.
+- Selecting a category immediately follows its fragment link.
+- Focus the selected section and close the disclosure.
+- Preserve browser history and deep-link anchors.
+- Preserve desktop sticky navigation and scroll tracking.
+- Retain all technology links, icons, and category content.
+- Respect the existing reduced-motion scrolling rule.
+- Do not introduce a new dropdown library or dependency.
+
+Verification: test touch, keyboard, screen reader, mobile,
+200% zoom, light/dark themes, and browser Back behavior.
