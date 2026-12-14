@@ -21,9 +21,7 @@ interface ProjectCardProps {
   project: Project;
 }
 
-export default function ProjectCard({
-  project,
-}: ProjectCardProps) {
+export default function ProjectCard({ project }: ProjectCardProps) {
   return (
     <motion.article
       whileHover={cardHover}
@@ -53,48 +51,33 @@ export default function ProjectCard({
             video={project.media?.video ?? project.video}
             title={project.title}
             placeholderTitle={project.media?.placeholderTitle}
-            placeholderDescription={
-              project.media?.placeholderDescription
-            }
+            placeholderDescription={project.media?.placeholderDescription}
           />
         </div>
 
         <header className="mb-6 flex items-start justify-between gap-4">
           <div>
-            <h3 className="text-2xl font-bold">
-              {project.title}
-            </h3>
+            <h3 className="text-2xl font-bold">{project.title}</h3>
 
-            <p className="mt-1 text-sm text-[var(--primary)]">
+            <p className="mt-1 text-sm text-[var(--accent)]">
               {project.tagline}
             </p>
           </div>
 
-          <StatusBadge
-            status={project.status}
-            config={projectStatusConfig}
-          />
+          <StatusBadge status={project.status} config={projectStatusConfig} />
         </header>
 
-        {project.impact && (
-          <Callout className="mb-6">
-            {project.impact}
-          </Callout>
-        )}
+        {project.impact && <Callout className="mb-6">{project.impact}</Callout>}
 
         <p className="mb-6 leading-7 text-[var(--muted-foreground)]">
           {project.description}
         </p>
 
         <section className="mb-6">
-          <HighlightsList
-            items={project.highlights}
-          />
+          <HighlightsList items={project.highlights} />
         </section>
 
-        <TechStack
-          technologies={project.technologies}
-        />
+        <TechStack technologies={project.technologies} />
 
         <div
           className="

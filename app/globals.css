@@ -1,5 +1,16 @@
 @import "tailwindcss";
 
+:root {
+  --font-content: var(--font-ibm-plex-sans);
+  --font-display: var(--font-manrope);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display), system-ui, sans-serif;
+}
+
 /* ---------- Design Tokens ---------- */
 
 :root {
@@ -32,10 +43,11 @@
   --muted-background: #f4f4f5;
 
   --accent: #2563eb;
+  --accent-foreground: #ffffff;
 
   /* Elevation */
   --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.08);
-  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.10);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
   --shadow-lg: 0 8px 20px rgba(0, 0, 0, 0.14);
 }
 
@@ -69,9 +81,10 @@
   --muted-background: #27272a;
 
   --accent: #60a5fa;
+  --accent-foreground: #09090b;
 
   /* Elevation */
-  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.30);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.3);
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.35);
   --shadow-lg: 0 8px 20px rgba(0, 0, 0, 0.45);
 }
@@ -90,7 +103,7 @@ body {
     background-color 0.3s ease,
     color 0.3s ease;
 
-  font-family: Inter, system-ui, sans-serif;
+  font-family: var(--font-content), system-ui, sans-serif;
   min-height: 100vh;
 }
 

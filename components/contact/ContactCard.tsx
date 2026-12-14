@@ -21,13 +21,11 @@ export default function ContactCard({
     <Card className="group flex h-full flex-col justify-between transition-shadow duration-200 hover:shadow-lg">
       <div>
         <div className="mb-6 flex items-center gap-4">
-          <div className="rounded-xl bg-[var(--secondary)] p-3 text-[var(--primary)]">
+          <div className="rounded-xl bg-[var(--surface)] p-3 text-[var(--accent)]">
             <Icon className="h-6 w-6" />
           </div>
 
-          <h3 className="text-2xl font-semibold">
-            {title}
-          </h3>
+          <h3 className="text-2xl font-semibold">{title}</h3>
         </div>
 
         <p className="leading-7 text-[var(--muted-foreground)]">
@@ -36,7 +34,8 @@ export default function ContactCard({
       </div>
 
       <div className="mt-8">
-        <span className="
+        <span
+          className="
             inline-flex
             rounded-lg
             bg-[var(--accent)]
@@ -44,11 +43,12 @@ export default function ContactCard({
             py-2
             text-sm
             font-medium
-            text-white
+            text-[var(--accent-foreground)]
             transition-colors
             duration-200
             group-hover:brightness-110
-            ">
+            "
+        >
           {buttonLabel}
         </span>
       </div>

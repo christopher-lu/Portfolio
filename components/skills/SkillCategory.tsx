@@ -16,9 +16,7 @@ interface SkillCategoryProps {
   category: Technology["category"];
 }
 
-export default function SkillCategory({
-  category,
-}: SkillCategoryProps) {
+export default function SkillCategory({ category }: SkillCategoryProps) {
   const metadata = technologyCategoryMetadata[category];
   const technologies = getTechnologiesByCategory(category);
 
@@ -33,19 +31,11 @@ export default function SkillCategory({
         >
           <header className="space-y-3">
             <div className="flex items-center gap-3">
-              <div
-                className="rounded-lg bg-[var(--secondary)] p-2 text-[var(--accent)]"
-              >
-                <Icon
-                  aria-hidden="true"
-                  className="h-5 w-5"
-                />
+              <div className="rounded-lg bg-[var(--surface)] p-2 text-[var(--accent)]">
+                <Icon aria-hidden="true" className="h-5 w-5" />
               </div>
 
-              <h2
-                id={`${category}-heading`}
-                className="text-xl font-semibold"
-              >
+              <h2 id={`${category}-heading`} className="text-xl font-semibold">
                 {metadata.title}
               </h2>
             </div>
@@ -57,10 +47,7 @@ export default function SkillCategory({
 
           <div className="flex flex-wrap gap-3">
             {technologies.map((technology) => (
-              <SkillCard
-                key={technology}
-                technology={technology}
-              />
+              <SkillCard key={technology} technology={technology} />
             ))}
           </div>
         </section>

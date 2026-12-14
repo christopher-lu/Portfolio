@@ -3,12 +3,7 @@ import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
 export type BadgeVariant =
-  | "primary"
-  | "secondary"
-  | "success"
-  | "warning"
-  | "danger"
-  | "outline";
+  "primary" | "secondary" | "success" | "warning" | "danger" | "outline";
 
 interface BadgeProps {
   children: ReactNode;
@@ -19,8 +14,8 @@ interface BadgeProps {
 
 const variants: Record<BadgeVariant, string> = {
   primary: `
-    bg-[var(--primary)]
-    text-white
+    bg-[var(--accent)]
+    text-[var(--accent-foreground)]
   `,
 
   secondary: `
@@ -75,7 +70,7 @@ export default function Badge({
         transition-colors
         `,
         variants[variant],
-        className
+        className,
       )}
     >
       {icon}

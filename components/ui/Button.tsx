@@ -4,12 +4,7 @@ import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
 type ButtonVariant =
-  | "primary"
-  | "secondary"
-  | "outline"
-  | "github"
-  | "success"
-  | "danger";
+  "primary" | "secondary" | "outline" | "github" | "success" | "danger";
 
 interface ButtonProps {
   href?: string;
@@ -43,7 +38,7 @@ focus-visible:ring-offset-[var(--background)]
 const variants: Record<ButtonVariant, string> = {
   primary: `
     bg-[var(--accent)]
-    text-white
+    text-[var(--accent-foreground)]
     hover:scale-105
     hover:opacity-90
   `,
@@ -62,7 +57,7 @@ const variants: Record<ButtonVariant, string> = {
     bg-transparent
     text-[var(--accent)]
     hover:bg-[var(--accent)]
-    hover:text-white
+    hover:text-[var(--accent-foreground)]
   `,
 
   github: `
@@ -107,16 +102,12 @@ export default function Button({
       grayscale
       pointer-events-none
       `,
-    className
+    className,
   );
 
   if (disabled || !href) {
     return (
-      <button
-        type="button"
-        disabled
-        className={classes}
-      >
+      <button type="button" disabled className={classes}>
         {children}
       </button>
     );

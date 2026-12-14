@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
-import { Inter } from "next/font/google";
+import { IBM_Plex_Sans, Manrope } from "next/font/google";
 
 import "./globals.css";
 
@@ -9,9 +9,17 @@ import Navbar from "@/components/navigation/Navbar";
 import { siteConfig } from "@/data/siteConfig";
 import StructuredData from "@/components/seo/StructuredData";
 
-const inter = Inter({
+const manrope = Manrope({
   subsets: ["latin"],
   display: "swap",
+  variable: "--font-manrope",
+});
+
+const ibmPlexSans = IBM_Plex_Sans({
+  subsets: ["latin"],
+  display: "swap",
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-ibm-plex-sans",
 });
 
 export const metadata: Metadata = {
@@ -82,8 +90,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className={inter.className}>
+    <html
+      lang="en"
+      className={`${manrope.variable} ${ibmPlexSans.variable}`}
+      suppressHydrationWarning
+    >
+      <body>
         <ThemeProvider>
           <StructuredData />
 
