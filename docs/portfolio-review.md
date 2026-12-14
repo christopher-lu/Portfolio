@@ -334,3 +334,56 @@ with a centered, manually controlled showcase carousel.
 - Reduced motion: instantaneous carousel changes.
 - Project count edge cases: zero, one, two, and several projects.
 - Browser QA and regression tests before production release.
+
+## Experience Timeline
+
+### Checkpoint 2/4 Decision
+
+Replace stacked experience cards with an editorial, scroll-led
+career timeline.
+
+- Show currently active experience first, then remaining roles
+  by descending start year.
+- Preserve overlapping employment and open-source work.
+- Use a sticky date/employer navigator on desktop.
+- Highlight the relevant timeline entry while scrolling.
+- Use a simple vertical timeline on mobile.
+- Keep every achievement and technology accessible in the page.
+- Avoid forced transitions, hidden content, and scroll-jacking.
+- Respect reduced-motion preferences.
+- Preserve existing roles, dates, descriptions, and metrics.
+
+### Verification
+
+- Test sticky navigation and active-entry changes.
+- Verify anchor navigation and keyboard focus.
+- Inspect light/dark themes, mobile layouts, and 200% zoom.
+- Verify overlapping dates display without alteration.
+- Confirm all roles, achievements, and technologies remain present.
+
+### Experience Timeline Layout and Technology Refinement
+
+- Move desktop experience content to the left.
+- Move sticky chronology to the right.
+- Preserve existing scrolling and active-role tracking.
+- Render experience content before supplementary navigation.
+- Restore technology logos from the centralized registry.
+- Use compact, borderless technology labels.
+- Keep professional achievements visually dominant.
+- Preserve all original experience data and metrics.
+- Keep the mobile layout single-column.
+
+### Technology Capsule Visual System
+
+Experience technology labels use soft, full-radius capsules.
+
+- Retain registered technology icons and recognizable names.
+- Use IBM Plex Sans with readable, medium-weight labels.
+- Keep a consistent 16px icon size.
+- Use theme-aware neutral backgrounds and subtle borders.
+- Ensure light-mode capsules remain visibly distinct.
+- Avoid shadows, gradients, animation, and decorative accent colors.
+- Keep static technology labels non-interactive.
+- Preserve all original technology entries.
+
+Review this treatment before reusing it in Skills and case studies.
