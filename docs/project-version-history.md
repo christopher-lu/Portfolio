@@ -137,9 +137,9 @@ uncommitted Checkpoint 3/4 worktree is protected.
 - This URL migration occurs on the review branch before deployment; the old
   `original-alpha-showcase` URL was not previously published as a history page.
 
-## Portfolio v2.0 (August 2026)
+## Developer Portfolio — August 2026
 
-- August 2026 is the release month of Portfolio v2.0. The release is supported
+- August 2026 is the confirmed month of this archived Developer Portfolio release. The release is supported
   by Git history at `f40df2a85f9cb42c40b33ba9f98a9b012a2f0bb9` and the owner's confirmation.
 - Historical page: `/projects/portfolio/versions/2026-08`.
 - The project record, architecture and engineering story are captured from that

@@ -13,10 +13,57 @@
       "page_title": "Christopher Lu | Full Stack Software Engineer",
       "sha256": "c960a28c951d6f1b2ddf80ed23981398cc329324a04bb309fcfe27f3a343ba56",
       "slug": "home-light",
-      "tab_label": "Home \u00b7 Light",
+      "tab_label": "Home · Light",
       "theme": "light",
       "url": "https://christopherlu.dev/",
       "width": 1440
+    },
+    {
+      "filename": "portfolio-v2-live-2026-12-15-home-dark.png",
+      "final_url": "https://christopherlu.dev/",
+      "heading": "Christopher Lu Selected Projects Did I Do That (DIDT) TECHNOLOGIES",
+      "height": 2879,
+      "html_class": "dark",
+      "label": "Homepage, dark theme",
+      "page_title": "Christopher Lu | Full Stack Software Engineer",
+      "sha256": "da3c42920fbfd761960bc59623a7beafce9bf907171ffcc2972e5a977521b8b6",
+      "slug": "home-dark",
+      "tab_label": "Home · Dark",
+      "theme": "dark",
+      "url": "https://christopherlu.dev/",
+      "width": 1440
+    },
+    {
+      "filename": "portfolio-v2-live-2026-12-15-about-light.png",
+      "final_url": "https://christopherlu.dev/about",
+      "heading": "About Building reliable software with a focus on people, performance, and maintainability. Engineering Philosophy Current Focus My Journey Beyond Engineering",
+      "height": 1847,
+      "html_class": "light",
+      "label": "About page, light theme",
+      "page_title": "Christopher Lu | Full Stack Software Engineer",
+      "sha256": "a10bf4487c79d19c2d3060f9ba3c95fa21a251bf8d6c24be61cc1ea8e94e170f",
+      "slug": "about-light",
+      "tab_label": "About",
+      "theme": "light",
+      "url": "https://christopherlu.dev/about",
+      "width": 1440
+    },
+    {
+      "slug": "experience-light",
+      "filename": "portfolio-v2-live-2026-12-15-experience-light.png",
+      "url": "https://christopherlu.dev/experience",
+      "final_url": "https://christopherlu.dev/experience",
+      "label": "Experience page, light theme",
+      "tab_label": "Experience",
+      "theme": "light",
+      "html_class": "light",
+      "page_title": "Christopher Lu | Full Stack Software Engineer",
+      "heading": "Experience Full Stack Software Engineer Software Engineer Customer Support Analyst II Specialist (Product, Business, & Tier 1 Voice/Chat Support)",
+      "width": 1440,
+      "height": 2831,
+      "sha256": "3353c58ca6582390de25402954697f62957ef3aecf3d608b536348bdee368d8f",
+      "capture_local_date": "2026-12-15",
+      "captured_at": "2026-12-15T23:29:40.739415+00:00"
     },
     {
       "filename": "portfolio-v2-live-2026-12-15-projects-light.png",
@@ -46,21 +93,6 @@
       "tab_label": "Case study",
       "theme": "light",
       "url": "https://christopherlu.dev/projects/portfolio",
-      "width": 1440
-    },
-    {
-      "filename": "portfolio-v2-live-2026-12-15-about-light.png",
-      "final_url": "https://christopherlu.dev/about",
-      "heading": "About Building reliable software with a focus on people, performance, and maintainability. Engineering Philosophy Current Focus My Journey Beyond Engineering",
-      "height": 1847,
-      "html_class": "light",
-      "label": "About page, light theme",
-      "page_title": "Christopher Lu | Full Stack Software Engineer",
-      "sha256": "a10bf4487c79d19c2d3060f9ba3c95fa21a251bf8d6c24be61cc1ea8e94e170f",
-      "slug": "about-light",
-      "tab_label": "About",
-      "theme": "light",
-      "url": "https://christopherlu.dev/about",
       "width": 1440
     },
     {
@@ -94,22 +126,24 @@
       "width": 1440
     },
     {
-      "filename": "portfolio-v2-live-2026-12-15-home-dark.png",
-      "final_url": "https://christopherlu.dev/",
-      "heading": "Christopher Lu Selected Projects Did I Do That (DIDT) TECHNOLOGIES",
-      "height": 2879,
-      "html_class": "dark",
-      "label": "Homepage, dark theme",
-      "page_title": "Christopher Lu | Full Stack Software Engineer",
-      "sha256": "da3c42920fbfd761960bc59623a7beafce9bf907171ffcc2972e5a977521b8b6",
-      "slug": "home-dark",
-      "tab_label": "Home \u00b7 Dark",
-      "theme": "dark",
-      "url": "https://christopherlu.dev/",
-      "width": 1440
+      "slug": "contact-light",
+      "filename": "portfolio-v2-live-2026-12-15-contact-light.png",
+      "url": "https://christopherlu.dev/contact",
+      "final_url": "https://christopherlu.dev/contact",
+      "label": "Contact page, light theme",
+      "tab_label": "Contact",
+      "theme": "light",
+      "html_class": "light",
+      "page_title": "Contact | Christopher Lu | Christopher Lu",
+      "heading": "Contact Let's build something great together.",
+      "width": 1440,
+      "height": 1215,
+      "sha256": "91be42e8cfe5f7431c9146975b829ab1577dcdd20e910c52efb623a79f6dbd95",
+      "capture_local_date": "2026-12-15",
+      "captured_at": "2026-12-15T23:29:43.275878+00:00"
     }
   ],
-  "description": "Dated pre-redesign live captures included alongside the original August 2026 image",
+  "description": "Nine dated pre-redesign production page captures, plus the independent original August 2026 preview",
   "historical_commit": "f40df2a85f9cb42c40b33ba9f98a9b012a2f0bb9",
   "not_verified_as_august_2026_ui": true,
   "original_august_image": "public/images/projects/portfolio-v2-2026-08.png",
@@ -119,5 +153,15 @@
     "device_scale_factor": 1,
     "height": 900,
     "width": 1440
-  }
+  },
+  "navigation_order": [
+    "Home",
+    "About",
+    "Experience",
+    "Projects",
+    "Skills",
+    "Writing",
+    "Contact"
+  ],
+  "additional_capture_recorded_at": "2026-12-15T23:29:43.429547+00:00"
 }

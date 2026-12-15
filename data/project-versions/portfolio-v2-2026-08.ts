@@ -1,5 +1,5 @@
 /**
- * Preserved Developer Portfolio v2.0 project case study, released August 2026.
+ * Preserved Developer Portfolio project case study, archived August 2026.
  * Original source revision: f40df2a85f9cb42c40b33ba9f98a9b012a2f0bb9
  * Historical project content/architecture/story are copied from that commit.
  * Original PNG preview bytes are independently frozen from that commit.
@@ -77,13 +77,6 @@ const originalPortfolioProject: Project = {
     // Add more screenshots only after capturing and verifying real August-era pages.
     screenshots: [
       {
-        src: PORTFOLIO_V2_IMAGE,
-        label: "Original preview",
-        alt: "Archived Developer Portfolio v2.0 project preview",
-        platform: "web",
-        caption: "Project preview preserved from the August 2026 release.",
-      },
-      {
         src: "/images/projects/portfolio-v2-live-2026-12-15-home-light.png",
         alt: "Full-page homepage, light theme screenshot from the pre-redesign live portfolio",
         platform: "web",
@@ -91,6 +84,33 @@ const originalPortfolioProject: Project = {
         previewFit: "cover-top",
         caption:
           "Pre-redesign live website captured 2026-12-15: Homepage, light theme.",
+      },
+      {
+        src: "/images/projects/portfolio-v2-live-2026-12-15-home-dark.png",
+        alt: "Full-page homepage, dark theme screenshot from the pre-redesign live portfolio",
+        platform: "web",
+        label: "Home · Dark",
+        previewFit: "cover-top",
+        caption:
+          "Pre-redesign live website captured 2026-12-15: Homepage, dark theme.",
+      },
+      {
+        src: "/images/projects/portfolio-v2-live-2026-12-15-about-light.png",
+        alt: "Full-page about page, light theme screenshot from the pre-redesign live portfolio",
+        platform: "web",
+        label: "About",
+        previewFit: "cover-top",
+        caption:
+          "Pre-redesign live website captured 2026-12-15: About page, light theme.",
+      },
+      {
+        src: "/images/projects/portfolio-v2-live-2026-12-15-experience-light.png",
+        alt: "Full-page experience page, light theme, from the pre-redesign live website",
+        platform: "web",
+        label: "Experience",
+        previewFit: "cover-top",
+        caption:
+          "Pre-redesign live website captured 2026-12-15: Experience page, light theme.",
       },
       {
         src: "/images/projects/portfolio-v2-live-2026-12-15-projects-light.png",
@@ -111,15 +131,6 @@ const originalPortfolioProject: Project = {
           "Pre-redesign live website captured 2026-12-15: Portfolio project case study, light theme.",
       },
       {
-        src: "/images/projects/portfolio-v2-live-2026-12-15-about-light.png",
-        alt: "Full-page about page, light theme screenshot from the pre-redesign live portfolio",
-        platform: "web",
-        label: "About",
-        previewFit: "cover-top",
-        caption:
-          "Pre-redesign live website captured 2026-12-15: About page, light theme.",
-      },
-      {
         src: "/images/projects/portfolio-v2-live-2026-12-15-skills-light.png",
         alt: "Full-page skills directory, light theme screenshot from the pre-redesign live portfolio",
         platform: "web",
@@ -138,17 +149,24 @@ const originalPortfolioProject: Project = {
           "Pre-redesign live website captured 2026-12-15: Writing and speaking, light theme.",
       },
       {
-        src: "/images/projects/portfolio-v2-live-2026-12-15-home-dark.png",
-        alt: "Full-page homepage, dark theme screenshot from the pre-redesign live portfolio",
+        src: "/images/projects/portfolio-v2-live-2026-12-15-contact-light.png",
+        alt: "Full-page contact page, light theme, from the pre-redesign live website",
         platform: "web",
-        label: "Home · Dark",
+        label: "Contact",
         previewFit: "cover-top",
         caption:
-          "Pre-redesign live website captured 2026-12-15: Homepage, dark theme.",
+          "Pre-redesign live website captured 2026-12-15: Contact page, light theme.",
+      },
+      {
+        src: PORTFOLIO_V2_IMAGE,
+        label: "Original preview",
+        alt: "Original Developer Portfolio project preview from August 2026",
+        platform: "web",
+        caption: "Project preview preserved from the August 2026 release.",
       },
     ],
     showcaseDisclosure:
-      "The first image is the original August 2026 PNG preserved from the pinned source commit. Additional full-page images were captured from the public pre-redesign website on 2026-12-15; they document the later live deployment and are not asserted to be exact August-era captures.",
+      "The final image is the original August 2026 PNG preserved from the pinned source commit. Other full-page images were captured from the public pre-redesign website in December 2026; they document the later live deployment and are not asserted to be exact August-era captures.",
   },
 
   technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
@@ -182,7 +200,7 @@ const originalPortfolioProject: Project = {
 export const portfolioVersions: readonly ProjectVersion[] = [
   {
     id: "2026-08",
-    label: "Portfolio v2.0",
+    label: "Developer Portfolio — August 2026",
     releaseMonth: "2026-08",
     sequence: 1,
     summary:

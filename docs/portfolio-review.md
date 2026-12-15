@@ -707,7 +707,6 @@ This media work is part of the existing **Checkpoint 4/4: Quality Assurance & Re
 
 **Status as of December 15, 2026:** Both walkthrough videos are pending. The current Portfolio homepage cover/full-page screenshot and historical eight-image gallery were locally captured and passed reported QA. No media recording, Git staging, commit, push, merge, or deployment is authorized by this roadmap entry.
 
-
 ### Walkthrough review disposition — December 15, 2026
 
 The first automated local Portfolio browser walkthrough was recorded as a
@@ -718,7 +717,6 @@ registered in either current or historical project data. An intentionally
 framed, manually directed recording remains required, as does the verified
 new DIDT walkthrough. Both videos and their posters are still
 **pre-deployment blockers**. Do not substitute the rejected draft.
-
 
 ## Checkpoint 4/4 — SEO Remediation and Release Acceptance
 
@@ -745,3 +743,14 @@ After final approved deployment, verify the production canonicals, sitemap,
 robots directives, social previews, security headers and Search Console
 indexing status. The updated Portfolio and DIDT videos remain required.
 No additional checkpoint, merge, deployment or automatic release is authorized.
+
+## Checkpoint 4/4 — Featured Card and Historical Portfolio Navigation Refinement
+
+- Retain the established split-image Featured Work card. Use one accessible, keyboard-focusable link for the entire card rather than two redundant anchors; the CTA remains visible and is styled as text within the link. No unrelated project-card changes.
+- Rename only the displayed historical Portfolio release label to **Developer Portfolio — August 2026**. Preserve `/projects/portfolio/versions/2026-08`, the pinned source revision and the original August image bytes. Existing filenames can retain their provenance-based names.
+- Present dated pre-redesign captures in navbar order: Home (light/dark), About, Experience, Projects (directory/case study), Skills, Writing, Contact. Keep the original August preview as the final, clearly identified archival image.
+- Experience and Contact are separately dated full-page captures of the public pre-redesign deployment, not reconstructions of the August 2026 source. Preserve original capture hashes and the manifest's original creation timestamp.
+- Verify full-card mouse/keyboard navigation, ten-image gallery selection, fullscreen arrows/Escape/focus restoration, screen-width/mobile reflow, and source, production build, type, lint and dependency security checks before review-branch commit.
+- Supplied mobile Lighthouse results for the local production build: Home 100/100/96/100, Projects 95/100/96/100, Portfolio detail 94/96/96/100, Skills 100/100/96/100, and Experience 100/100/96/100 (Performance/Accessibility/Best Practices/SEO). These are lab measurements, not deployed field metrics.
+- Portfolio case study accessibility still reports a color-contrast issue; inspect the expanded affected elements and correct them before release. The local-only Vercel Analytics script 404 appears in the screenshots; verify production deployment behavior rather than suppressing the script merely to raise the Best Practices score.
+- The automated Portfolio walkthrough remains rejected and both approved videos remain pre-deployment blockers. Do not merge or deploy without explicit release approval.
