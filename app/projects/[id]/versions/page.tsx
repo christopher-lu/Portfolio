@@ -1,3 +1,4 @@
+import { pageSeoMetadata } from "@/lib/seo-metadata";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -26,11 +27,18 @@ export async function generateMetadata({
 }: HistoryIndexPageProps): Promise<Metadata> {
   const { id } = await params;
   const project = getProjectById(id);
-  return {
-    title: project
-      ? `${project.title} — Development history`
-      : "Project history",
-  };
+  const versions = getProjectVersions(id);
+  if (!project || versions.length === 0) {
+    return {
+      title: "Project history not found",
+      robots: { index: false, follow: false },
+    };
+  }
+  return pageSeoMetadata({
+    path: `/projects/${encodeURIComponent(id)}/versions`,
+    title: `${project.title} — Development History`,
+    description: `Explore the documented development history, earlier versions and engineering decisions behind ${project.title}.`,
+  });
 }
 
 export default async function HistoryIndexPage({

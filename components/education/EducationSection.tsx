@@ -8,29 +8,23 @@ import EducationCard from "@/components/education/EducationCard";
 
 import { education } from "@/data/education";
 
-import {
-  fadeUpContainer,
-  fadeUpItem,
-} from "@/lib/animations";
+import { fadeUpContainer, fadeUpItem } from "@/lib/animations";
 
 export default function EducationSection() {
   return (
     <Container>
-      <section
-        aria-labelledby="education-heading"
-        className="py-16"
-      >
+      <section aria-labelledby="education-heading" className="py-16">
         <header className="mb-12">
-          <h2
+          <h1
             id="education-heading"
             className="text-4xl font-bold tracking-tight"
           >
             Education
-          </h2>
+          </h1>
 
           <p className="mt-4 max-w-2xl text-[var(--muted-foreground)]">
-            A foundation in scientific problem solving complemented by
-            immersive training in modern full stack software engineering.
+            A foundation in scientific problem solving complemented by immersive
+            training in modern full stack software engineering.
           </p>
         </header>
 
@@ -45,10 +39,7 @@ export default function EducationSection() {
           className="space-y-8"
         >
           {education.map((item) => (
-            <motion.div
-              key={item.id}
-              variants={fadeUpItem}
-            >
+            <motion.div key={item.id} variants={fadeUpItem}>
               <EducationCard education={item} />
             </motion.div>
           ))}

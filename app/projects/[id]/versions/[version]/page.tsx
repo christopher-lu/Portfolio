@@ -1,3 +1,4 @@
+import { pageSeoMetadata } from "@/lib/seo-metadata";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -28,13 +29,17 @@ export async function generateMetadata({
   const { id, version } = await params;
   const project = getProjectById(id);
   const snapshot = getProjectVersion(id, version);
-  return {
-    title:
-      project && snapshot
-        ? `${snapshot.label} — ${project.title} development history`
-        : "Project version",
-    description: snapshot?.summary,
-  };
+  if (!project || !snapshot) {
+    return {
+      title: "Project version not found",
+      robots: { index: false, follow: false },
+    };
+  }
+  return pageSeoMetadata({
+    path: `/projects/${encodeURIComponent(id)}/versions/${encodeURIComponent(version)}`,
+    title: `${snapshot.label} — ${project.title} Development History`,
+    description: snapshot.summary,
+  });
 }
 
 export default async function VersionDetailPage({

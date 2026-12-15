@@ -1,6 +1,14 @@
+import { pageSeoMetadata } from "@/lib/seo-metadata";
 import Link from "next/link";
 
 import Section from "@/components/ui/Section";
+
+export const metadata = pageSeoMetadata({
+  path: "/about",
+  title: "About",
+  description:
+    "Learn about Christopher Lu’s background in biology, full-stack software engineering, and current work across web, mobile, and APIs.",
+});
 
 export default function AboutPage() {
   return (

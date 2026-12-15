@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageSeoMetadata } from "@/lib/seo-metadata";
 import { notFound } from "next/navigation";
 
 import { ArchitectureDiagram } from "@/components/architecture";
@@ -16,6 +18,24 @@ interface ProjectPageProps {
   params: Promise<{
     id: string;
   }>;
+}
+
+export async function generateMetadata({
+  params,
+}: ProjectPageProps): Promise<Metadata> {
+  const { id } = await params;
+  const project = getProjectById(id);
+  if (!project) {
+    return {
+      title: "Project not found",
+      robots: { index: false, follow: false },
+    };
+  }
+  return pageSeoMetadata({
+    path: `/projects/${encodeURIComponent(id)}`,
+    title: `${project.title} — Case Study`,
+    description: project.description,
+  });
 }
 
 export function generateStaticParams() {

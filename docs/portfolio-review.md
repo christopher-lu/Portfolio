@@ -718,3 +718,30 @@ registered in either current or historical project data. An intentionally
 framed, manually directed recording remains required, as does the verified
 new DIDT walkthrough. Both videos and their posters are still
 **pre-deployment blockers**. Do not substitute the rejected draft.
+
+
+## Checkpoint 4/4 — SEO Remediation and Release Acceptance
+
+The December 15, 2026 read-only production-rendered baseline on review
+commit `466c85f` found 17 high-priority SEO findings. The homepage was
+clear; the audit identified non-home canonical errors and additional
+metadata/indexing issues. The saved baseline is under Downloads, not in
+the repository. The baseline does not establish real Google indexing or
+field Core Web Vitals.
+
+The scoped SEO correction assigns a distinct canonical URL, page title,
+description, Open Graph URL and Twitter metadata to each named page,
+including all current project and version-history routes. It adds those
+case studies and history routes, Writing, and Education to the sitemap
+without fabricated modification timestamps; Education receives a page-level
+H1. No project content or media is changed.
+
+SEO release acceptance remains pending until a fresh local production
+build and the same 17-route rendered audit show no unresolved findings.
+Run mobile and desktop Lighthouse for SEO, performance, accessibility and
+best practices; record real results rather than inventing scores. Finish
+responsive, keyboard, 200% zoom, light/dark and reduced-motion acceptance.
+After final approved deployment, verify the production canonicals, sitemap,
+robots directives, social previews, security headers and Search Console
+indexing status. The updated Portfolio and DIDT videos remain required.
+No additional checkpoint, merge, deployment or automatic release is authorized.
