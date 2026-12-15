@@ -289,10 +289,21 @@ export const projects: Project[] = [
 
     displayOrder: 3,
 
-    image: "/images/projects/portfolio.webp",
+    image: "/images/projects/portfolio-current-home-cover.png",
 
     media: {
-      cover: "/images/projects/portfolio.webp",
+      cover: "/images/projects/portfolio-current-home-cover.png",
+      screenshots: [
+        {
+          src: "/images/projects/portfolio-current-home-full.png",
+          alt: "Redesigned Developer Portfolio homepage captured from the local production build",
+          platform: "web",
+          label: "Redesigned homepage",
+          previewFit: "cover-top",
+          caption:
+            "Full-page view of the current Portfolio redesign, captured locally before deployment.",
+        },
+      ],
     },
 
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],

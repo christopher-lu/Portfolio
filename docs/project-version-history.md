@@ -136,3 +136,25 @@ uncommitted Checkpoint 3/4 worktree is protected.
   URL policy. Keep existing media and release claims unchanged.
 - This URL migration occurs on the review branch before deployment; the old
   `original-alpha-showcase` URL was not previously published as a history page.
+
+## Portfolio v2.0 (August 2026)
+
+- August 2026 is the release month of Portfolio v2.0. The release is supported
+  by Git history at `f40df2a85f9cb42c40b33ba9f98a9b012a2f0bb9` and the owner's confirmation.
+- Historical page: `/projects/portfolio/versions/2026-08`.
+- The project record, architecture and engineering story are captured from that
+  source revision rather than the active project registry. The archived project
+  image is an independent byte-for-byte copy of `public/images/projects/portfolio.webp` from the
+  same commit, stored at `public/images/projects/portfolio-v2-2026-08.png` with its true PNG extension. The original
+  .webp filename contained PNG bytes; the published path is left untouched.
+- The single original project preview is displayed using the shared gallery.
+  Additional August-era screenshots of Home, Writing or other screens must be
+  sourced and verified before being added. Do not fabricate historical media.
+- The archived repository link points to the immutable August 2026 source
+  revision instead of following the repository's moving default branch.
+- The page preserves the older _case-study content_ in today's portfolio design
+  system. It is not a fully hosted copy of the older live website.
+- The current Developer Portfolio page is free to continue evolving. Keep
+  the archived image and snapshot independent of future redesign media.
+- No changes to DIDT, the current project registry, user-owned `AGENTS.md`,
+  or production deployment are part of this archival update.

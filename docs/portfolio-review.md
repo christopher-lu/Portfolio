@@ -613,3 +613,108 @@ release work still requires approved replacement media, responsive and
 accessibility review, security findings disposition, release regression and
 explicit production approval. This editorial update does not authorize a
 TestFlight build, backend migration, commit, branch push, merge or deployment.
+
+## Checkpoint 4/4 — Home, Writing, and Atmospheric Design
+
+The Home and Writing refinements remain in the existing four-checkpoint plan.
+
+- Keep one sitewide, static, theme-aware blue/slate ambient wash over a gently
+  tinted neutral canvas. Home receives a modestly stronger gradient near the
+  introduction. Other pages share the same palette and restraint, without
+  introducing decorative images, animated blobs, or a fixed gradient layer.
+- Keep Home concise: professional introduction, authentic current work, one
+  primary Projects action, secondary Resume link, and a compact featured case
+  study rather than reproducing its complete detail page.
+- Present Writing & Speaking as date-led editorial entries, not an animated card
+  grid. Preserve existing contribution data, dates, organizations, and topics.
+  The panel entry has no verified destination (`href: "#"`), so it must not
+  become a misleading clickable action. Do not invent a recording or article.
+- Use a small mount animation for Home's introduction, with single-use scroll
+  reveals on Home's featured work and Writing entries. Content is visible in
+  server-rendered HTML and without JavaScript. Reduced Motion disables movement.
+  No parallax, scroll-jacking, repeated reveals, or new runtime dependencies.
+- Preserve DIDT media and the September 2026 history snapshot, existing project
+  content, the completed Checkpoint 3/4 commits, and unrelated `AGENTS.md`.
+- Before committing: run format, TypeScript, lint, build, audit, and
+  `git diff --check`. Verify Home and Writing in both themes, 375px, desktop,
+  200% zoom, reduced motion, keyboard navigation, and actual external links.
+  Do not merge or deploy before the separately approved release gate.
+
+## Checkpoint 4/4 — Light Mode Atmospheric Refinement
+
+Visual review at desktop widths showed that the light-theme ambient color was
+nearly imperceptible compared with the dark-theme homepage. Increase only the
+light-theme blue/slate wash opacity, while keeping a static, localized gradient
+and the existing restrained dark mode. Preserve foreground and card contrast,
+the neutral reading canvas, reduced-motion behavior, and all project content.
+Before release, visually inspect Home and longer editorial pages at desktop,
+375px, light/dark themes, and 200% zoom. No additional sticky navigator on
+Writing while its history remains limited to two entries; retain its date-led
+editorial rows.
+
+## Checkpoint 4/4 — Document-Length Atmospheric Background
+
+- Visual review identified that the sitewide `body` gradient was constrained to
+  `1100px`, making the first viewport atmospheric and long pages almost flat.
+- Extend the static, shared blue/slate palette across the document. Apply subtle
+  washes near the top, middle, and lower portions, while retaining Home's
+  slightly stronger hero accent.
+- Keep gradient layers in normal document flow: no fixed or sticky attachment,
+  parallax, keyframes, or scroll-position-driven effects.
+- Preserve neutral reading surfaces, readable contrast, and the existing
+  reduced-motion behavior in both themes. No card, link, media, or project
+  history changes are included here.
+- Before release, compare Home, About, Writing, Projects, Skills, and the long
+  case studies on desktop and 375px in both themes, at 200% zoom and with
+  reduced motion enabled.
+
+## Checkpoint 4/4 — Required Current-Version Walkthrough Media (Pre-Deployment)
+
+### Scope and version boundary
+
+This media work is part of the existing **Checkpoint 4/4: Quality Assurance & Release Preparation**. It does not create a fifth checkpoint, authorize a production release, or alter the completed historical archives.
+
+- **Current DIDT project:** Replace the default working-app demonstration only after a verified updated native build and recording are approved. Retain the existing recording as historical evidence without overwriting its bytes. The September 2026 historical DIDT page remains independent.
+- **Current Developer Portfolio project:** Add a real walkthrough recorded from the final validated **unreleased redesign**, not the still-deployed older website. Integrate it with the current project page, not `/projects/portfolio/versions/2026-08`.
+- **Historical Portfolio V2.0:** Keep the original August 2026 screenshot and December 15, 2026 live pre-redesign page captures together, with their distinct provenance and release labels; do not add the new-redesign walkthrough to the historical page.
+- **Existing completed media:** The current Portfolio cover and full-homepage capture, plus the historical screenshot gallery, have passed the reported local build/browser QA. Preserve the image assets and capture manifests.
+
+### Required media deliverable A — Updated DIDT walkthrough (pending)
+
+- [ ] Confirm native-device acceptance and identify the **actual** validated DIDT build/version. Do not infer TestFlight distribution from source or build output.
+- [ ] Capture authentic screen interactions from that build: Today, boolean and quantitative check-ins, correction/undo, habit creation/editing, History and insights, lifecycle recovery, and supported theme/navigation changes. Omit unsupported or unverified flows.
+- [ ] Keep recordings free from real user information, personal credentials, notification secrets, and private account data; use a controlled demo account.
+- [ ] Produce an optimized playback file and a matching poster derived from the recording; record capture date, build provenance, dimensions, and SHA-256 hashes. Use new asset paths rather than overwriting the old video/poster.
+- [ ] Update only the **current** DIDT `media.demoVideo`, poster, description, and version-specific copy once accepted. Move the previously current recording into the historical-demo presentation if not already present; retain its original bytes and the `#project-demo` Demo CTA.
+- [ ] Verify native player controls, accessible heading/description, playback on desktop and mobile browsers, and no regressions in the September 2026 historical page.
+
+### Required media deliverable B — Redesigned Portfolio walkthrough (pending)
+
+- [ ] Record a concise **60–90 second** walkthrough from the final local/preview production build of the redesigned website, after layout and motion are accepted. Do not use production `christopherlu.dev` until the redesign is deployed.
+- [ ] Show the new homepage and its motion, project discovery, current Portfolio case study and historical gallery, Skills navigation, Writing page, light/dark themes, and mobile responsive layout. Avoid inactive or unfinished features.
+- [ ] Follow a suggested ~85-second sequence: 0–10 s Home; 10–25 s Projects; 25–40 s Portfolio case study/history; 40–52 s Skills; 52–63 s Writing; 63–73 s theme switching; 73–85 s mobile navigation. Adjust to the actual footage; do not claim exact times before recording.
+- [ ] Export an optimized MP4 (H.264; AAC only if audio is included), a real poster frame, and optional captions/transcript if there is narration. Record capture date, source revision, dimensions, and SHA-256 hashes.
+- [ ] Add the accepted recording to the **current** Portfolio case study through its existing `ProjectDemoVideo` component and `media.demoVideo`/poster fields, with a landscape layout and useful heading/description. Add a Demo CTA pointing to `#project-demo` only after its playback destination exists and works.
+- [ ] Test native controls, loading, focus, 200% zoom, mobile/desktop playback, accessible descriptions, light/dark UI, and reduced motion where appropriate.
+
+### Final release gate — both videos
+
+- [ ] Both media files and poster images exist at registered paths and are verified against recorded fingerprints.
+- [ ] Current Portfolio cover/full-page screenshots and all historical galleries remain correctly attributed; no historical media is replaced or silently reconstructed.
+- [ ] DIDT's updated recording matches the actual accepted mobile release state, and the prior video remains accessible in history.
+- [ ] Re-run targeted media/browser QA and full TypeScript, lint, formatting, production build, and dependency audit; record outcomes without assuming success.
+- [ ] Complete broader responsive/accessibility/security checks and obtain **explicit approval** before merging or deploying the redesign.
+
+**Status as of December 15, 2026:** Both walkthrough videos are pending. The current Portfolio homepage cover/full-page screenshot and historical eight-image gallery were locally captured and passed reported QA. No media recording, Git staging, commit, push, merge, or deployment is authorized by this roadmap entry.
+
+
+### Walkthrough review disposition — December 15, 2026
+
+The first automated local Portfolio browser walkthrough was recorded as a
+review-only WebM, with a verified file hash, but **rejected after visual
+review**. The transitions were jumpy and the pauses landed in whitespace
+with page elements cut off. It is **not approved release media** and is not
+registered in either current or historical project data. An intentionally
+framed, manually directed recording remains required, as does the verified
+new DIDT walkthrough. Both videos and their posters are still
+**pre-deployment blockers**. Do not substitute the rejected draft.

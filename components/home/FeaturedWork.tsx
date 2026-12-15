@@ -1,6 +1,9 @@
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+
 import Container from "@/components/layouts/Container";
+import RevealOnScroll from "@/components/motion/RevealOnScroll";
 import FeaturedProjectCard from "@/components/projects/FeaturedProjectCard";
-import Button from "@/components/ui/Button";
 
 import { projects } from "@/data/projects";
 
@@ -12,47 +15,53 @@ export default function FeaturedWork() {
     .sort(
       (a, b) =>
         (a.featuredPriority ?? Number.MAX_SAFE_INTEGER) -
-        (b.featuredPriority ?? Number.MAX_SAFE_INTEGER)
+        (b.featuredPriority ?? Number.MAX_SAFE_INTEGER),
     )
     .slice(0, MAX_FEATURED_PROJECTS);
 
-  if (featuredProjects.length === 0) {
-    return null;
-  }
+  if (featuredProjects.length === 0) return null;
 
   return (
-    <section className="py-20">
+    <section
+      className="pb-24 pt-8 sm:pb-28 sm:pt-12"
+      aria-labelledby="featured-work-heading"
+    >
       <Container>
-        <header className="mb-12 max-w-3xl">
-          <p className="text-sm font-semibold uppercase tracking-widest text-[var(--accent)]">
-            Featured Work
-          </p>
+        <RevealOnScroll>
+          <header className="mb-9 max-w-2xl sm:mb-12">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--accent)]">
+              Featured Work
+            </p>
+            <h2
+              id="featured-work-heading"
+              className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl"
+            >
+              Selected Projects
+            </h2>
+            <p className="mt-4 leading-7 text-[var(--muted-foreground)]">
+              A closer look at the products, systems, and engineering decisions
+              behind my work.
+            </p>
+          </header>
+        </RevealOnScroll>
 
-          <h2 className="mt-3 text-4xl font-bold tracking-tight">
-            Selected Projects
-          </h2>
-
-          <p className="mt-4 text-lg leading-8 text-[var(--muted-foreground)]">
-            A collection of projects highlighting full-stack engineering,
-            cloud-native infrastructure, scalable application architecture,
-            and modern user experiences.
-          </p>
-        </header>
-
-        <div className="space-y-16">
+        <div className="space-y-8">
           {featuredProjects.map((project) => (
-            <FeaturedProjectCard
-              key={project.id}
-              project={project}
-            />
+            <RevealOnScroll key={project.id}>
+              <FeaturedProjectCard project={project} />
+            </RevealOnScroll>
           ))}
         </div>
 
-        <div className="mt-12 flex justify-center">
-          <Button href="/projects" variant="outline">
-            Explore All Projects →
-          </Button>
-        </div>
+        <RevealOnScroll className="mt-8 flex justify-end">
+          <Link
+            href="/projects"
+            className="inline-flex min-h-11 items-center gap-2 rounded-sm text-sm font-semibold text-[var(--accent)] underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]"
+          >
+            Explore all projects
+            <ArrowRight aria-hidden="true" className="h-4 w-4" />
+          </Link>
+        </RevealOnScroll>
       </Container>
     </section>
   );

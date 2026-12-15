@@ -21,6 +21,10 @@ export interface ProjectScreenshot {
   alt: string;
   platform: "mobile" | "web" | "showcase";
   caption?: string;
+  /** Short label shown below the gallery. */
+  label?: string;
+  /** Preview crop only; fullscreen uses the original image. */
+  previewFit?: "contain" | "cover-top";
 }
 
 export interface ProjectMedia {

@@ -1,0 +1,30 @@
+{
+  "branch": "review/portfolio-design-security",
+  "browser": "159.0.8154.59",
+  "capture_mode": "local_undeployed_production_build",
+  "captured_at": "2026-12-15T17:02:22.912389-05:00",
+  "cover": {
+    "file": "public/images/projects/portfolio-current-home-cover.png",
+    "height": 810,
+    "sha256": "7a272599f0ec2d01910fd1698cae9c40d540bc86c34657c10aea1fb35fc77721",
+    "width": 1440
+  },
+  "deploy_status_at_capture": "local_unreleased",
+  "description": "Current Developer Portfolio redesign, not the historical August 2026 version",
+  "full_page": {
+    "file": "public/images/projects/portfolio-current-home-full.png",
+    "height": 1579,
+    "sha256": "823697492e95082478d85d4e88d8e0ea9175a4d278d4a9baa6452dda8e9a9781",
+    "width": 1440
+  },
+  "head": "c583da49e8a0cf4a674336fadb1a1470bd4e9796",
+  "historical_2026_08_unmodified": true,
+  "source": "127.0.0.1 (local only)",
+  "source_route": "/",
+  "theme": "light",
+  "viewport": {
+    "device_scale_factor": 1,
+    "height": 810,
+    "width": 1440
+  }
+}

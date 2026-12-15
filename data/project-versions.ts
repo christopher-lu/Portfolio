@@ -1,5 +1,6 @@
 import type { ProjectVersion } from "@/types/project-version";
 import { didtVersions } from "./project-versions/didt-original-alpha";
+import { portfolioVersions } from "./project-versions/portfolio-v2-2026-08";
 
 /**
  * Past versions only. Current releases continue to use data/projects.ts.
@@ -13,4 +14,4 @@ import { didtVersions } from "./project-versions/didt-original-alpha";
  */
 export const projectVersions: Readonly<
   Record<string, readonly ProjectVersion[]>
-> = { didt: didtVersions };
+> = { didt: didtVersions, portfolio: portfolioVersions };
