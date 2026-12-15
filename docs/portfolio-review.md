@@ -589,3 +589,27 @@ DIDT Alpha is `/projects/didt/versions/2026-09`, displayed as September 2026.
 The shared project-history selector enforces one entry per project per month.
 No current project content, archived media, unrelated `AGENTS.md` work, Git
 refs, or production deployment is changed by this routing refinement.
+
+### Checkpoint 4/4 — DIDT Integrated Case Study (Media Pending)
+
+The DIDT main case study is revised as a complete, ongoing product story rather
+than a release changelog. The overview, highlights, platform milestones,
+architecture narrative and engineering insights reflect confirmed Mobile,
+Backend, and Web source capabilities. Native reminders, historical insights,
+account management and recovery are described in their respective client/API
+boundaries, not as an unverified synchronized public release.
+
+Evidence reviewed: DIDT Mobile native visual refresh Checkpoint 5/6 source and
+platform audit notes; Backend authoritative tracking/reminder and account
+contracts; Web architecture, History analytics and account/settings source.
+The refreshed native interface has not yet passed final device acceptance or
+been distributed as the new TestFlight update. Browser/backend integration and
+hosted rollout acceptance are separate gates.
+
+Unchanged pending verified media: existing DIDT screenshots, poster, original
+working-app recording and Demo anchor. The September 2026 historical release
+at `/projects/didt/versions/2026-09` remains independent and immutable. Final
+release work still requires approved replacement media, responsive and
+accessibility review, security findings disposition, release regression and
+explicit production approval. This editorial update does not authorize a
+TestFlight build, backend migration, commit, branch push, merge or deployment.

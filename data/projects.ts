@@ -21,10 +21,10 @@ export const projects: Project[] = [
     tagline: "Small habits. Daily wins. Lasting growth.",
 
     description:
-      "DIDT is a cross-platform habit tracker built around quick daily check-ins, flexible schedules, and reliable progress history. Its React Native and Expo client is being distributed to iOS testers through TestFlight with a refreshed native interface. The shared NestJS and PostgreSQL API also supports a functional Next.js web client that continues to evolve.",
+      "DIDT is a habit tracker designed to make doing and recording a habit faster than managing one. Its React Native and Expo mobile app and Next.js web client use a shared NestJS API backed by Prisma and PostgreSQL. Flexible schedules, quick check-ins, quantity-based goals, mobile reminders, calendar insights, and recoverable habit management make it easier to follow routines without sacrificing accurate progress.",
 
     impact:
-      "Combined a simple daily workflow with reliable tracking rules, so users can change goals, correct entries, and restore deleted habits without distorting their progress. A shared NestJS backend supports consistent behavior across the mobile app and the web experience in development.",
+      "Created a consistent daily workflow with schedule-aware tracking, reversible corrections, and meaningful progress history. The shared backend owns habit eligibility, tracking, and recovery while mobile and web provide focused experiences without creating competing definitions of completion.",
 
     category: "Full Stack",
 
@@ -103,21 +103,21 @@ export const projects: Project[] = [
     milestones: [
       {
         platform: "Mobile",
-        status: "Refreshed iOS TestFlight build",
+        status: "iOS Alpha in TestFlight",
         description:
-          "React Native and Expo app with the refreshed native experience, daily tracking, habit management, history and analytics, local reminders, and recoverable deletion. The latest build is available to invited TestFlight testers.",
+          "React Native and Expo app with Today check-ins, quantitative corrections, opt-in local reminders, calendar insights, and recoverable habit management. The native visual and analytics refresh has passed source QA; updated device acceptance and distribution are pending.",
       },
       {
         platform: "Backend",
         status: "Shared API functional",
         description:
-          "NestJS REST API with Prisma and PostgreSQL owns authentication, scheduling, tracking, reminder projections, lifecycle recovery, and history for the mobile and web clients. Deployment and security readiness are tracked separately from feature completion.",
+          "NestJS REST API with Prisma and PostgreSQL manages accounts, schedule eligibility, tracking snapshots, lifecycle recovery, history, and upcoming reminder projections. New account-contract integration and release readiness still require verification.",
       },
       {
         platform: "Web",
-        status: "Functional web client · in development",
+        status: "Functional client; integration QA ongoing",
         description:
-          "Next.js and React client with Today, Habits, Categories, History, analytics, and settings, consuming the same authoritative backend contracts as mobile. Feature and accessibility refinements continue; public web release is not implied.",
+          "Next.js and React client for Today, habits, categories, historical analytics, and account settings. Browser accessibility, isolated account-flow integration, and hosted release verification remain in progress.",
       },
     ],
 
@@ -143,12 +143,12 @@ export const projects: Project[] = [
     ],
 
     highlights: [
-      "Built the React Native and Expo app for daily habit check-ins, management, and reminders",
-      "Implemented schedule-aware check-off and quantitative tracking with custom increments, corrections, and undo",
-      "Preserved historical accuracy when schedules, targets, and tracking settings change",
-      "Added calendar history, progress analytics, archiving, and 30-day recovery for deleted habits",
-      "Developed a shared NestJS API with Prisma and PostgreSQL for mobile and web clients",
-      "Extended the Next.js web client with Today, habits, categories, history, and analytics",
+      "Built the React Native and Expo experience for fast daily check-ins, habit organization, and opt-in local reminders",
+      "Implemented reversible check-off and quantity tracking with custom increments, corrections, and progress beyond a target",
+      "Preserved accurate history through schedule changes, timezone-aware dates, and occurrence configuration snapshots",
+      "Developed calendar views and progress insights for completion trends, goal attainment, and recorded quantities",
+      "Supported favorites, pins, archive, guarded deletion, undo, and a 30-day recovery window",
+      "Connected the mobile and Next.js clients to one NestJS, Prisma, and PostgreSQL API for consistent account and tracking rules",
     ],
 
     metrics: [],

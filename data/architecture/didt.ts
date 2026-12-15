@@ -7,13 +7,13 @@ export const didtArchitecture: ArchitectureDiagram = {
   parallelClients: [
     {
       id: "mobile",
-      title: "Mobile Application — Alpha",
-      details: ["React Native", "Expo", "TypeScript"],
+      title: "Mobile Application",
+      details: ["React Native", "Expo", "Local Reminders"],
     },
     {
       id: "web",
-      title: "Web Application — In Development",
-      details: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+      title: "Web Application",
+      details: ["Next.js", "React", "TanStack Query"],
     },
   ],
 
@@ -23,8 +23,8 @@ export const didtArchitecture: ArchitectureDiagram = {
       title: "Shared Backend API",
       details: [
         "NestJS REST API",
-        "JWT Authentication",
-        "Authoritative Tracking & History",
+        "Account & Habit Lifecycle",
+        "Tracking, History & Reminder Projections",
       ],
     },
     {
