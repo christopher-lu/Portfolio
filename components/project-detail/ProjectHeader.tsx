@@ -15,44 +15,58 @@ export default function ProjectHeader({ project }: ProjectHeaderProps) {
   const screenshots = project.media?.screenshots ?? [];
 
   return (
-    <header className="space-y-8">
-      {screenshots.length > 0 ? (
-        <div className="space-y-3">
+    <header className="space-y-10">
+      <div className="space-y-6">
+        <div className="flex flex-wrap items-center gap-4">
+          <p className="text-sm font-medium text-[var(--muted-foreground)]">
+            {project.category}
+          </p>
+
+          <StatusBadge status={project.status} config={projectStatusConfig} />
+        </div>
+
+        <div className="max-w-4xl space-y-4">
+          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
+            {project.title}
+          </h1>
+
+          <p className="text-lg leading-8 text-[var(--accent)] sm:text-xl">
+            {project.tagline}
+          </p>
+        </div>
+
+        <ProjectLinks
+          resources={project.resources}
+          resourceNotice={project.resourceNotice}
+          appearance="editorial"
+        />
+      </div>
+
+      <div className="space-y-4">
+        {screenshots.length > 0 ? (
           <ProjectMediaGallery
             title={project.title}
             screenshots={screenshots}
           />
-          {project.media?.showcaseDisclosure && (
-            <p className="text-center text-sm leading-6 text-[var(--muted-foreground)]">
-              {project.media.showcaseDisclosure}
-            </p>
-          )}
-        </div>
-      ) : (
-        <ProjectImage
-          image={project.media?.cover ?? project.image}
-          video={project.media?.video ?? project.video}
-          title={project.title}
-          variant="featured"
-          placeholderTitle={project.media?.placeholderTitle}
-          placeholderDescription={project.media?.placeholderDescription}
-        />
-      )}
+        ) : (
+          <div className="overflow-hidden rounded-2xl border border-[var(--border)]">
+            <ProjectImage
+              image={project.media?.cover ?? project.image}
+              video={project.media?.video ?? project.video}
+              title={project.title}
+              variant="featured"
+              placeholderTitle={project.media?.placeholderTitle}
+              placeholderDescription={project.media?.placeholderDescription}
+            />
+          </div>
+        )}
 
-      <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
-        <div className="space-y-3">
-          <h1 className="text-5xl font-bold tracking-tight">{project.title}</h1>
-
-          <p className="text-xl text-[var(--accent)]">{project.tagline}</p>
-        </div>
-
-        <StatusBadge status={project.status} config={projectStatusConfig} />
+        {project.media?.showcaseDisclosure && (
+          <p className="mx-auto max-w-3xl text-center text-sm leading-6 text-[var(--muted-foreground)]">
+            {project.media.showcaseDisclosure}
+          </p>
+        )}
       </div>
-
-      <ProjectLinks
-        resources={project.resources}
-        resourceNotice={project.resourceNotice}
-      />
     </header>
   );
 }

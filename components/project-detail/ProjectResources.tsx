@@ -6,18 +6,14 @@ interface ProjectResourcesProps {
   project: Project;
 }
 
-export default function ProjectResources({
-  project,
-}: ProjectResourcesProps) {
+export default function ProjectResources({ project }: ProjectResourcesProps) {
   if (!project.resources?.length) {
     return null;
   }
 
   return (
     <section className="pt-8">
-      <ProjectLinks
-        resources={project.resources}
-      />
+      <ProjectLinks resources={project.resources} />
     </section>
   );
 }

@@ -8,18 +8,24 @@ interface Props {
 }
 
 export default function ArchitectureDiagram({ diagram }: Props) {
+  const isStandaloneFlow = !diagram.parallelClients;
+
   return (
-    <section className="space-y-8">
+    <section
+      aria-label={diagram.title ?? "System architecture"}
+      className="space-y-8"
+    >
       {diagram.title && (
-        <h2 className="text-3xl font-bold">{diagram.title}</h2>
+        <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">
+          {diagram.title}
+        </h2>
       )}
 
-      <div>
+      <div className="mx-auto max-w-4xl">
         {diagram.parallelClients && (
           <>
             <p className="sr-only">
-              Mobile and web applications independently connect to the same
-              backend API; neither communicates through the other.
+              Both clients independently connect to the shared backend API.
             </p>
             <div className="grid grid-cols-2 gap-3 sm:gap-6">
               {diagram.parallelClients.map((client) => (
@@ -34,7 +40,7 @@ export default function ArchitectureDiagram({ diagram }: Props) {
 
         {diagram.layers.map((layer, index) => (
           <div key={layer.id}>
-            <ArchitectureLayer layer={layer} />
+            <ArchitectureLayer layer={layer} dense={isStandaloneFlow} />
             {index < diagram.layers.length - 1 && <ArchitectureConnector />}
           </div>
         ))}

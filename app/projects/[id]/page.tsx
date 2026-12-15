@@ -5,6 +5,7 @@ import EngineeringStory from "@/components/engineering-story/EngineeringStory";
 import Container from "@/components/layouts/Container";
 import BackLink from "@/components/navigation/BackLink";
 import ProjectHeader from "@/components/project-detail/ProjectHeader";
+import ProjectHistoryLink from "@/components/project-history/ProjectHistoryLink";
 import ProjectDemoVideo from "@/components/project-detail/ProjectDemoVideo";
 import ProjectOverview from "@/components/project-detail/ProjectOverview";
 import { RelatedProjects } from "@/components/related-projects";
@@ -33,7 +34,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
   }
 
   return (
-    <Container className="space-y-24 py-20">
+    <Container className="space-y-16 py-10 sm:space-y-20 sm:py-14 lg:space-y-24">
       <BackLink href="/projects">Back to Projects</BackLink>
 
       <ProjectHeader project={project} />
@@ -55,6 +56,8 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
       {project.engineeringStory && (
         <EngineeringStory story={project.engineeringStory} />
       )}
+
+      <ProjectHistoryLink projectId={project.id} />
 
       <RelatedProjects currentProjectId={project.id} />
     </Container>

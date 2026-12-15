@@ -457,3 +457,135 @@ technical index.
 
 Verification: test touch, keyboard, screen reader, mobile,
 200% zoom, light/dark themes, and browser Back behavior.
+
+## Editorial Project Case Studies
+
+### Checkpoint 3/4 — Presentation
+
+Refine the shared case-study layout for DIDT, KlusterBud,
+and the developer portfolio.
+
+- Lead with project identity, status, and relevant actions.
+- Keep authentic screenshots and demo recordings prominent.
+- Preserve disclosures distinguishing composed imagery
+  from actual product demonstrations.
+- Replace the italic impact callout with readable supporting text.
+- Present development milestones as editorial status rows.
+- Present engineering decisions as structured reading sections,
+  not repeated bordered cards.
+- Reuse established technology capsules.
+- Preserve meaningful architecture-diagram grouping.
+- Maintain semantic headings and responsive reflow.
+- Avoid unnecessary motion and new dependencies.
+
+### Content and Release Protection
+
+- Do not change data/projects.ts.
+- Do not change engineering-story content or architecture data.
+- Do not replace DIDT screenshots, demo files, or poster artwork.
+- Keep the current Demo anchor at #project-demo.
+- Preserve all existing project resources and visibility rules.
+- Complete the typed historical-demo framework separately
+  within Checkpoint 3/4 before final DIDT integration.
+- Do not merge to production until explicit release approval.
+
+### Visual and Functional Verification
+
+- All three project case studies.
+- Light and dark presentation.
+- Desktop, mobile, and 200% zoom.
+- Screenshot gallery, thumbnail buttons, and keyboard navigation.
+- Project Demo anchor and video playback.
+- Public/private project resource behavior.
+- Engineering-story and architecture content preservation.
+- Readability, heading order, and horizontal overflow.
+
+## Case-Study Refinements: Visual QA Follow-Up
+
+### Checkpoint 3/4
+
+- Make Working App Demo a full section heading, with clear hierarchy over its description.
+- Increase Project focus title hierarchy without competing with the Overview heading.
+- Use restrained project resource actions and display private source references as explanatory text, not disabled calls to action.
+- Simplify architecture-diagram surfaces while preserving all clients, stages, text, and semantic relationships.
+- Replace the large horizontally scrolling thumbnail filmstrip with an accessible, compact gallery: one media stage, caption, position, segment navigation, explicit previous/next buttons, and keyboard controls. It supports landscape showcases and future portrait mobile captures.
+- Preserve all existing DIDT media filenames, posters, screenshots, descriptions, and the Demo CTA anchor. No new DIDT release media are authorized yet.
+- Update DIDT milestone text to distinguish the existing iOS TestFlight alpha, functional shared API, and functional web client still under integration QA. Do not claim a new mobile build or public web/backend release.
+- Update Developer Portfolio copy to distinguish the current site from the unreleased redesign. Retain current portfolio cover imagery until replacement is verified.
+- Keep all other project descriptions, architecture data, and engineering stories unchanged.
+
+### Release and QA gates
+
+- Verify mobile, tablet, desktop, light/dark, 200% zoom and reduced motion.
+- Verify screenshot changing, focus visibility, screen-reader announcements, and no horizontal overflow.
+- Verify every public project link and that private projects have no misleading disabled actions.
+- Verify the Demo CTA still reaches `#project-demo` and videos retain native controls.
+- Verify that all DIDT current media and architecture source data are unchanged.
+- Update later release-specific DIDT recordings and screenshots only after the new mobile TestFlight build and evidence are ready.
+- Do not merge the redesign to production without explicit final approval.
+
+## Checkpoint 3/4 — Release-Ready Copy and Compact Architecture
+
+- This is **future release copy**, prepared on the unmerged review branch. It must NOT be deployed or publicly presented as completed TestFlight distribution until the new mobile build, final media, and content are verified.
+- The DIDT mobile milestone anticipates a refreshed iOS TestFlight release. Verify actual build distribution and supported capabilities before final merge; do not invent a build number or release date.
+- The backend and web descriptions reflect their functional source architecture without asserting public web release or completed backend security/deployment gates.
+- The Developer Portfolio case study now describes the whole website, not merely this redesign sprint, including reusable components, responsive/themed design, discoverability, authentic evidence, navigable experience and skills, contact, and analytics. Validate these claims against final release QA.
+- Single-column diagrams (KlusterBud and Developer Portfolio) use a narrower, denser layer presentation. DIDT's two parallel clients and larger shared layers keep their existing proportions. The same visual tokens and semantic connector relationships remain.
+- Preserve DIDT's existing screenshots, demo video, poster, demo anchor, and historical media until verified replacements and the planned version history are integrated.
+- Do not commit/merge to production until the full review, visual/device/accessibility checks, refreshed DIDT media, and explicit approval are complete.
+
+## Checkpoint 3/4 — Highlight Hierarchy and Editorial Spacing
+
+- Engineering-story rows use balanced vertical padding above and below content so
+  the bottom line of each paragraph does not touch the next divider.
+- `What I built` summarizes enduring capabilities, not a sprint-by-sprint changelog.
+  Six relevant highlights are retained for each DIDT and Developer Portfolio;
+  equal counts are an editorial choice here, not a global project rule.
+- DIDT emphasizes tracking semantics, recoverability, historical accuracy,
+  cross-platform work, and the shared backend. Claims about the refreshed
+  TestFlight build still require release verification before production merge.
+- Developer Portfolio emphasizes reusable architecture, responsive theming,
+  authentic project evidence, navigation, accessibility, and discoverability.
+- Vercel Web Analytics and dependency auditing remain documented in their
+  technical/security context, but are not elevated to headline portfolio features.
+- Public Repository links remain secondary text links with an icon, hover state,
+  and visible keyboard focus; a prominent Demo action remains primary where present.
+  Do not restyle disabled/private repository labels as active buttons.
+- No screenshots, demo files, architecture data, or DIDT release gates change.
+
+### DIDT Previous Alpha Content Snapshot
+
+The original published DIDT case study is archived from `origin/main` at
+`e22a1d599663b6426946959c632a783a155d2a08` into an independent versioned source module. The history index,
+archived content page, and link are activated on the review branch. This is
+not a second live version of DIDT: the main project will switch to the refreshed
+TestFlight content before release. Until then both routes intentionally show
+similar product evidence. All original media bytes/paths must remain stable,
+and no production merge occurs without the new assets and explicit approval.
+
+### Project History Visual Consistency and Chronology
+
+Checkpoint 3/4: Historical pages use the current portfolio design while
+preserving the original screenshots, walkthrough, engineering narrative,
+and stable URL. The current project stays authoritative. Private repositories
+appear as quiet informational labels, not outdated disabled buttons.
+The shared release timeline is on the right at desktop sizes and follows
+content on mobile. Dates display **Month Year** without an exact day.
+No commit, merge, or deployment is part of the history refinement.
+
+### Historical DIDT Alpha Month-Year Chronology
+
+Checkpoint 3/4: DIDT Alpha is displayed as **September 2026** across the
+historical index, detail page, and timeline. The stored month is
+`releaseMonth: "2026-09"`; the exact testing debut day was not verified or
+invented. All future project versions display Month Year, including legacy
+`releaseDate` values. No media, current DIDT copy, `AGENTS.md`, Git refs, or
+deployment changed.
+
+### Canonical Project History URLs (Checkpoint 3/4)
+
+Historical routes use YYYY-MM URL identifiers rather than editorial titles.
+DIDT Alpha is `/projects/didt/versions/2026-09`, displayed as September 2026.
+The shared project-history selector enforces one entry per project per month.
+No current project content, archived media, unrelated `AGENTS.md` work, Git
+refs, or production deployment is changed by this routing refinement.

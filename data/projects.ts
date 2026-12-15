@@ -21,7 +21,7 @@ export const projects: Project[] = [
     tagline: "Small habits. Daily wins. Lasting growth.",
 
     description:
-      "DIDT is a cross-platform habit tracker designed to make daily check-ins quick and progress easy to understand. It supports check-off and quantity-based habits, flexible schedules, calendar history, and recoverable habit management. The React Native and Expo app uses a shared NestJS API backed by PostgreSQL, which the Next.js web client is also integrating.",
+      "DIDT is a cross-platform habit tracker built around quick daily check-ins, flexible schedules, and reliable progress history. Its React Native and Expo client is being distributed to iOS testers through TestFlight with a refreshed native interface. The shared NestJS and PostgreSQL API also supports a functional Next.js web client that continues to evolve.",
 
     impact:
       "Combined a simple daily workflow with reliable tracking rules, so users can change goals, correct entries, and restore deleted habits without distorting their progress. A shared NestJS backend supports consistent behavior across the mobile app and the web experience in development.",
@@ -103,21 +103,21 @@ export const projects: Project[] = [
     milestones: [
       {
         platform: "Mobile",
-        status: "Alpha launched",
+        status: "Refreshed iOS TestFlight build",
         description:
-          "React Native and Expo app with daily tracking, habit management, calendar history, recovery, and theme support.",
+          "React Native and Expo app with the refreshed native experience, daily tracking, habit management, history and analytics, local reminders, and recoverable deletion. The latest build is available to invited TestFlight testers.",
       },
       {
         platform: "Backend",
-        status: "Functional",
+        status: "Shared API functional",
         description:
-          "Shared NestJS REST API with Prisma and PostgreSQL, handling authentication, scheduling, tracking, and history for both clients.",
+          "NestJS REST API with Prisma and PostgreSQL owns authentication, scheduling, tracking, reminder projections, lifecycle recovery, and history for the mobile and web clients. Deployment and security readiness are tracked separately from feature completion.",
       },
       {
         platform: "Web",
-        status: "Approaching Alpha",
+        status: "Functional web client · in development",
         description:
-          "Next.js client integrating authentication, dashboard views, habits, categories, and history through the shared API.",
+          "Next.js and React client with Today, Habits, Categories, History, analytics, and settings, consuming the same authoritative backend contracts as mobile. Feature and accessibility refinements continue; public web release is not implied.",
       },
     ],
 
@@ -143,10 +143,12 @@ export const projects: Project[] = [
     ],
 
     highlights: [
-      "Developed the React Native and Expo client for habit management and daily check-ins",
-      "Implemented schedule-aware check-off and quantity-based tracking with undo support",
-      "Built calendar history, completion analytics, and a 30-day habit recovery workflow",
-      "Extending shared API contracts and tracking rules to the Next.js web client",
+      "Built the React Native and Expo app for daily habit check-ins, management, and reminders",
+      "Implemented schedule-aware check-off and quantitative tracking with custom increments, corrections, and undo",
+      "Preserved historical accuracy when schedules, targets, and tracking settings change",
+      "Added calendar history, progress analytics, archiving, and 30-day recovery for deleted habits",
+      "Developed a shared NestJS API with Prisma and PostgreSQL for mobile and web clients",
+      "Extended the Next.js web client with Today, habits, categories, history, and analytics",
     ],
 
     metrics: [],
@@ -271,13 +273,13 @@ export const projects: Project[] = [
 
     title: "Developer Portfolio",
 
-    tagline: "Modern portfolio built with Next.js",
+    tagline: "Software projects, experience, and the work behind them",
 
     description:
-      "A responsive portfolio showcasing software engineering projects, publications, technical skills, and professional experience with reusable UI components and modern web technologies.",
+      "A responsive Next.js and TypeScript portfolio showcasing software engineering projects, hands-on demos, technical case studies, experience, skills, and writing. A focused editorial design makes projects easy to explore through a centered showcase, a career timeline, and direct skills navigation.",
 
     impact:
-      "Designed a reusable component architecture emphasizing accessibility, responsive design, maintainability, and scalability for future portfolio growth.",
+      "Built a maintainable, data-driven presentation with accessible navigation, light and dark themes, responsive layouts, searchable metadata, and straightforward ways to explore work and get in touch.",
 
     category: "Frontend",
 
@@ -296,10 +298,12 @@ export const projects: Project[] = [
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
 
     highlights: [
-      "Reusable component architecture",
-      "Dark & Light theme support",
-      "Responsive design",
-      "SEO-optimized App Router architecture",
+      "Built reusable, typed React components with project content separated from presentation",
+      "Designed responsive layouts for mobile and desktop with light and dark themes",
+      "Created project showcases and case studies featuring screenshots, recorded demos, and engineering decisions",
+      "Added a career timeline and skills directory with direct navigation and linked technology references",
+      "Supported keyboard navigation, visible focus, and reduced-motion preferences in interactive sections",
+      "Configured Next.js App Router metadata, social previews, and sitemap routes for discoverability",
     ],
 
     metrics: [],

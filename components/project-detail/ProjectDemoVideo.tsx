@@ -1,5 +1,3 @@
-import SectionHeading from "@/components/ui/SectionHeading";
-
 interface ProjectDemoVideoProps {
   src?: string;
   poster?: string;
@@ -23,9 +21,12 @@ export default function ProjectDemoVideo({
       aria-labelledby="project-demo-heading"
       className="scroll-mt-24 space-y-5"
     >
-      <SectionHeading as="h2" id="project-demo-heading">
+      <h2
+        id="project-demo-heading"
+        className="text-2xl font-semibold tracking-tight sm:text-3xl"
+      >
         {heading}
-      </SectionHeading>
+      </h2>
       {description && (
         <p className="max-w-3xl leading-7 text-[var(--muted-foreground)]">
           {description}
