@@ -182,6 +182,7 @@ export default function ProjectMediaGallery({
                   : "rounded-lg object-contain"
               }
               priority={index === 0}
+              fetchPriority={index === 0 ? "high" : undefined}
             />
           </div>
         </div>
@@ -193,7 +194,7 @@ export default function ProjectMediaGallery({
         <div className="mt-5 flex justify-center">
           <button
             type="button"
-            aria-label={`View ${active.alt} fullscreen`}
+            aria-label={`View full screenshot: ${active.alt}`}
             onClick={openFullscreen}
             className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-[var(--border)] px-4 py-2 text-sm font-medium text-[var(--foreground)] transition-colors hover:bg-[var(--background)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--accent)]"
           >

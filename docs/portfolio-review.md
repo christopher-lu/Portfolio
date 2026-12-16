@@ -754,3 +754,28 @@ No additional checkpoint, merge, deployment or automatic release is authorized.
 - Supplied mobile Lighthouse results for the local production build: Home 100/100/96/100, Projects 95/100/96/100, Portfolio detail 94/96/96/100, Skills 100/100/96/100, and Experience 100/100/96/100 (Performance/Accessibility/Best Practices/SEO). These are lab measurements, not deployed field metrics.
 - Portfolio case study accessibility still reports a color-contrast issue; inspect the expanded affected elements and correct them before release. The local-only Vercel Analytics script 404 appears in the screenshots; verify production deployment behavior rather than suppressing the script merely to raise the Best Practices score.
 - The automated Portfolio walkthrough remains rejected and both approved videos remain pre-deployment blockers. Do not merge or deploy without explicit release approval.
+
+## Checkpoint 4/4 — Lighthouse Accessibility and Local Analytics Remediation
+
+December 15, 2026 mobile Lighthouse evidence on
+`/projects/portfolio`, in both themes, reported Accessibility 96,
+Best Practices 96, and SEO 100. The two accessibility failures were:
+
+- Completed status badge: 3.65:1 white/green contrast, below 4.5:1
+  for its 12px text. Use an accessible green with white text.
+- View full screenshot control: `aria-label` omitted the visible
+  wording. Keep the visible wording in the accessible name.
+
+Local browser errors included a missing `/favicon.ico` and an
+`/_vercel/insights/script.js` request without the Vercel endpoint.
+Provide the favicon and render Vercel Analytics only in a Vercel
+deployment. Retain analytics on deployed previews and production.
+
+The first case-study image is the mobile LCP candidate and receives
+a high-priority fetch hint. Do not globally elevate image priority.
+
+Acceptance remains pending until the local production build and
+Lighthouse are rerun in both light and dark themes. Confirm the
+Analytics endpoint on the actual hosted Vercel preview. The two
+walkthrough videos, manual accessibility testing, security-header
+verification, and explicit deployment approval remain outstanding.

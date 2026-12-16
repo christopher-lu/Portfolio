@@ -26,7 +26,7 @@ const variants: Record<BadgeVariant, string> = {
   `,
 
   success: `
-    bg-emerald-600
+    bg-[#008055]
     text-white
   `,
 
