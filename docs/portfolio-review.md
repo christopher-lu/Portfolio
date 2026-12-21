@@ -779,3 +779,66 @@ Lighthouse are rerun in both light and dark themes. Confirm the
 Analytics endpoint on the actual hosted Vercel preview. The two
 walkthrough videos, manual accessibility testing, security-header
 verification, and explicit deployment approval remain outstanding.
+
+## Checkpoint 4/4 — DIDT Current-Case-Study Content Reconciliation (December 19, 2026)
+
+This content update describes the latest verified DIDT implementation without
+representing development acceptance as a hosted release. The fixed Portfolio
+checkpoint total remains **4/4**. No existing DIDT showcase or historical media
+is replaced by this content-only revision.
+
+### Verified source boundaries
+
+- **Native regional preferences:** DIDT Mobile regional configuration closed
+  at 9/9 on commit `42f6e4947fafc806415e6449088e8ef0c8c34969`.
+  Isolated compatible-API acceptance and iOS/Android functional checks passed,
+  including initial account setup, Settings edits, persistence across sign-in,
+  account isolation, user-selected locale/date order/separator, and native
+  History custom-range date selection. Canonical YYYY-MM-DD dates, timezone,
+  tracking snapshots, and reminder timing remain unchanged. No production API
+  enablement or public native release is inferred.
+- **Foldable compatibility:** Mobile's following workstream is a fixed
+  three-checkpoint/nine-step plan. Reviewed source commit
+  `780299fc123d57bce91b32d66b69ac2f55b089fe` adds shared adaptive
+  width and modal-layout primitives. Real fold/unfold, activity recreation,
+  device accessibility, and final mobile security/release QA remain open.
+  Shared-layout tests are not native foldable certification.
+- **Backend:** Reviewed security candidate
+  `aedeb55883e3fafaac2c9b499ea69526327eb74a` has local restricted-role
+  PostgreSQL and concurrency acceptance. Remaining security/load work,
+  hosted role/RLS and migration verification, account/client integration,
+  and separately authorized Railway release are not complete.
+- **Web:** The functional Next.js client has completed its earlier source
+  security/dependency checkpoint; final shared account integration and
+  hosted QA remain separate. Do not claim native regional preferences have
+  already shipped in Web or imply complete platform parity.
+
+### Current Portfolio file scope
+
+- `data/projects.ts`: Refresh only the **current** DIDT description, impact,
+  milestones, and highlights. Keep status **In Progress**, core tagline,
+  product showcase media, existing Demo CTA, and private-repository notice.
+- `data/engineering-stories/didt.ts`: Document the separation between
+  account-owned date presentation and canonical tracking dates; distinguish
+  isolated native/backend acceptance from future hosted release.
+- `data/architecture/didt.ts`: Note regional preferences within the shared
+  account API boundary, without changing the domain architecture.
+- Leave `data/project-versions/didt-original-alpha.ts`, historical images,
+  existing video, poster, and all other project data unchanged.
+
+### Deferred media and release gate
+
+- Record the **new** DIDT walkthrough only from the fully accepted native
+  build after remaining compatibility and security gates. Preserve the
+  earlier recording's bytes and add a verified historical-demo presentation
+  before switching the primary video. Do not change `media.demoVideo`,
+  poster, screenshot paths, or descriptions based on footage not yet recorded.
+- Record the current redesigned Portfolio walkthrough separately. The prior
+  rejected automated draft must not be used.
+- When both recordings and posters are verified, integrate them in the
+  existing **Checkpoint 4/4**, confirm playback and historical provenance,
+  rerun full build, accessibility, browser/SEO, and security acceptance, then
+  obtain **explicit approval** before merging or production deployment.
+
+This reconciliation is a review-branch content change, not a claim that the
+final native, backend, web integration, or production release gates are closed.

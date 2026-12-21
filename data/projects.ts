@@ -21,10 +21,10 @@ export const projects: Project[] = [
     tagline: "Small habits. Daily wins. Lasting growth.",
 
     description:
-      "DIDT is a habit tracker designed to make doing and recording a habit faster than managing one. Its React Native and Expo mobile app and Next.js web client use a shared NestJS API backed by Prisma and PostgreSQL. Flexible schedules, quick check-ins, quantity-based goals, mobile reminders, calendar insights, and recoverable habit management make it easier to follow routines without sacrificing accurate progress.",
+      "DIDT is a cross-platform habit tracker designed to make daily check-ins quick and history dependable. Its React Native and Expo mobile app and Next.js web client share a NestJS API backed by Prisma and PostgreSQL. Flexible schedules, check-off and quantitative tracking, reversible corrections, analytics, reminders, and recoverable habits are complemented by account-saved regional date preferences selected during initial setup or updated in Settings.",
 
     impact:
-      "Created a consistent daily workflow with schedule-aware tracking, reversible corrections, and meaningful progress history. The shared backend owns habit eligibility, tracking, and recovery while mobile and web provide focused experiences without creating competing definitions of completion.",
+      "Built an action-first native workflow and a shared backend-owned tracking model so mobile and web agree on eligibility, corrections, and historical outcomes. Regional date customization changes presentation rather than canonical calendar dates; foldable compatibility, hosted security, and final release verification remain in progress.",
 
     category: "Full Stack",
 
@@ -103,21 +103,21 @@ export const projects: Project[] = [
     milestones: [
       {
         platform: "Mobile",
-        status: "iOS Alpha in TestFlight",
+        status: "Regional preferences validated; foldable QA ongoing",
         description:
-          "React Native and Expo app with Today check-ins, quantitative corrections, opt-in local reminders, calendar insights, and recoverable habit management. The native visual and analytics refresh has passed source QA; updated device acceptance and distribution are pending.",
+          "React Native and Expo app with refreshed Today, Habits, History, and Settings experiences, quick tracking, reminders, and lifecycle recovery. Users can choose locale, date order, and separator during initial account setup and change them later in Settings. Regional formatting and native History date selection passed isolated API and iOS/Android functional acceptance; foldable and final security/release verification remain open.",
       },
       {
         platform: "Backend",
-        status: "Shared API functional",
+        status: "Shared API validated locally; hosted security pending",
         description:
-          "NestJS REST API with Prisma and PostgreSQL manages accounts, schedule eligibility, tracking snapshots, lifecycle recovery, history, and upcoming reminder projections. New account-contract integration and release readiness still require verification.",
+          "NestJS, Prisma, and PostgreSQL own authentication, regional account preferences, schedule eligibility, tracking snapshots, lifecycle recovery, history, and reminders. Restricted-role PostgreSQL isolation and concurrency tests have passed locally. Final security review, hosted role and migration verification, cross-client acceptance, and authorized Railway deployment remain pending.",
       },
       {
         platform: "Web",
-        status: "Functional client; integration QA ongoing",
+        status: "Functional client; security QA complete, integration ongoing",
         description:
-          "Next.js and React client for Today, habits, categories, historical analytics, and account settings. Browser accessibility, isolated account-flow integration, and hosted release verification remain in progress.",
+          "Next.js and React client for Today, Habits, Categories, History analytics, and account settings. Its source-level security and dependency review passed, while final shared account-contract integration, accessibility, and hosted release acceptance are ongoing. Native regional preferences do not imply completed Web preference parity.",
       },
     ],
 
@@ -143,12 +143,13 @@ export const projects: Project[] = [
     ],
 
     highlights: [
-      "Built the React Native and Expo experience for fast daily check-ins, habit organization, and opt-in local reminders",
+      "Refined the native Today, Habits, History, and Settings experiences for fast check-ins, accessible controls, and opt-in local reminders",
       "Implemented reversible check-off and quantity tracking with custom increments, corrections, and progress beyond a target",
       "Preserved accurate history through schedule changes, timezone-aware dates, and occurrence configuration snapshots",
-      "Developed calendar views and progress insights for completion trends, goal attainment, and recorded quantities",
+      "Built History Overview, Explore, and Calendar with flexible time periods, progress trends, and native custom-range date selection",
+      "Added account-saved regional date formatting: choose locale, numeric order, and separator at initial setup and edit them in Settings without changing canonical tracking dates",
       "Supported favorites, pins, archive, guarded deletion, undo, and a 30-day recovery window",
-      "Connected the mobile and Next.js clients to one NestJS, Prisma, and PostgreSQL API for consistent account and tracking rules",
+      "Kept mobile and Next.js clients aligned on one NestJS, Prisma, and PostgreSQL API; foldable and hosted security acceptance remain in progress",
     ],
 
     metrics: [],

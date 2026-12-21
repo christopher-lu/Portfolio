@@ -23,7 +23,7 @@ export const didtArchitecture: ArchitectureDiagram = {
       title: "Shared Backend API",
       details: [
         "NestJS REST API",
-        "Account & Habit Lifecycle",
+        "Account, Habit Lifecycle & Regional Preferences",
         "Tracking, History & Reminder Projections",
       ],
     },
