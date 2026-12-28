@@ -842,3 +842,33 @@ is replaced by this content-only revision.
 
 This reconciliation is a review-branch content change, not a claim that the
 final native, backend, web integration, or production release gates are closed.
+
+## Checkpoint 4/4 — DIDT Current Showcase Refresh (December 27, 2026)
+
+The approved v4 still-image carousel replaces only the current DIDT media
+references. The ten 1672 × 941 WebP compositions use genuine screenshots of the
+reviewed iPhone 18 Pro simulator build, a fictional demonstration account, and
+synthetic in-memory habit history. The native artifact reports version 1.1.0;
+**v4 identifies the showcase media revision**, not an application release.
+The captures are not evidence of hosted Backend acceptance or production release.
+
+- Capture source baseline: `0befa873a0b56540ba7da2885968b6962a337350`.
+- Reviewed candidate source SHA-256:
+  `38624d7a4ad27eb817f43b5406926a0e8420a0a50f170e5a9da11057a3b5786e`.
+- Signed simulator artifact receipt SHA-256:
+  `6d2b9fda02b0772e30b32d62cd1cabe296fb244a27e9a98790f57d492975db08`.
+- The ten approved images cover Today, quantitative tracking, History Overview
+  and Calendar, habit creation, sign-in, account registration, initial regional
+  setup, regional preferences, and appearance. The tracking composition includes
+  an enlarged crop of the real quantity controls. The Today image is the cover.
+- Preserve every v3 asset, the original alpha snapshot, existing walkthrough and
+  poster, demo description, and unrelated project content. The current disclosure
+  identifies the existing recording as earlier footage, not the refreshed build.
+- This still-image refresh is separately approved; the new DIDT and Portfolio
+  video recordings, playback acceptance, final native and cross-client gates,
+  and explicit production release approval remain outstanding. No merge or
+  deployment is authorized by this change.
+
+Rerun source checks, production build, dependency audits, local asset and route
+checks, and the carousel's mouse, keyboard, fullscreen and responsive acceptance
+before scoped review-branch delivery. Hosted preview acceptance remains separate.

@@ -37,65 +37,87 @@ export const projects: Project[] = [
     displayOrder: 1,
 
     media: {
-      cover: "/images/projects/didt/showcase-v3-today-overview.webp",
+      cover: "/images/projects/didt/showcase-v4-today-overview.webp",
       coverLayout: "banner",
       showcaseDisclosure:
-        "The images above are composed product showcases. The working app demo below shows actual interactions captured in the iOS Simulator.",
+        "These showcases use genuine iOS Simulator captures with a fictional demonstration account and synthetic habit history. The working app demo below is an earlier iOS Simulator recording.",
       demoVideo: "/videos/projects/didt-walkthrough.mp4",
       poster: "/images/projects/didt/didt-walkthrough-poster.jpg",
       demoVideoHeading: "Working App Demo",
       demoVideoLayout: "portrait",
       demoVideoDescription:
         "Recorded directly from DIDT running in the iOS Simulator. The walkthrough shows category and habit creation, custom increments and units, progress corrections and undo, calendar history, deletion and restoration, and theme switching.",
-      // Seven coordinated 1672×941 showcase images; use the same first image for the featured cover.
+      // Ten coordinated 1672×941 showcases; the first is the featured cover.
       screenshots: [
         {
-          src: "/images/projects/didt/showcase-v3-today-overview.webp",
-          alt: "DIDT Today dashboard showing scheduled habits and daily progress",
+          src: "/images/projects/didt/showcase-v4-today-overview.webp",
+          alt: "Today view with a daily progress card and water habit",
           platform: "showcase",
-          caption:
-            "Daily Progress: Check scheduled habits and see progress at a glance.",
+          label: "Today",
+          caption: "Daily Progress: View daily habits and completion progress.",
         },
         {
-          src: "/images/projects/didt/showcase-v3-flexible-tracking.webp",
-          alt: "DIDT tracking options for check-off and quantity-based habits",
+          src: "/images/projects/didt/showcase-v4-flexible-tracking.webp",
+          alt: "Tracking controls for water with quantity and corrections",
           platform: "showcase",
-          caption:
-            "Flexible Tracking: Check habits off or record quantities, customize units and tap increments, and keep priorities in view.",
+          label: "Tracking",
+          caption: "Flexible Tracking: Adjust quantities and correct values.",
         },
         {
-          src: "/images/projects/didt/showcase-v3-history-calendar.webp",
-          alt: "DIDT history calendar with completed habits and a progress summary",
+          src: "/images/projects/didt/showcase-v4-history-overview.webp",
+          alt: "History completion breakdown and monthly trend charts",
           platform: "showcase",
-          caption:
-            "History & Insights: Explore past check-ins and patterns over time.",
+          label: "History",
+          caption: "History & Insights: Review completion trends.",
         },
         {
-          src: "/images/projects/didt/showcase-v3-create-habit.webp",
-          alt: "DIDT habit creation screen with category, priority, and scheduling options",
+          src: "/images/projects/didt/showcase-v4-history-calendar.webp",
+          alt: "Calendar with daily completion indicators and a month summary",
           platform: "showcase",
-          caption:
-            "Create a Habit: Set up a routine with the schedule and tracking options that fit your goal.",
+          label: "Calendar",
+          caption: "Calendar History: See completion patterns by date.",
         },
         {
-          src: "/images/projects/didt/showcase-v3-sign-in.webp",
-          alt: "DIDT sign-in screen",
+          src: "/images/projects/didt/showcase-v4-create-habit.webp",
+          alt: "Create Habit form with category, priority, and frequency",
           platform: "showcase",
-          caption:
-            "Sign In: Return to your routines with a straightforward sign-in experience.",
+          label: "Create Habit",
+          caption: "Create a Habit: Configure priorities and schedules.",
         },
         {
-          src: "/images/projects/didt/showcase-v3-create-account.webp",
-          alt: "DIDT account registration screen",
+          src: "/images/projects/didt/showcase-v4-sign-in.webp",
+          alt: "DIDT sign in screen with empty email and password fields",
           platform: "showcase",
-          caption:
-            "Create Account: Set up an account to begin tracking your habits.",
+          label: "Sign In",
+          caption: "Sign In: Return to your routines.",
         },
         {
-          src: "/images/projects/didt/showcase-v3-appearance.webp",
-          alt: "DIDT appearance settings showing available themes",
+          src: "/images/projects/didt/showcase-v4-create-account.webp",
+          alt: "Create Account form with empty DIDT registration fields",
           platform: "showcase",
-          caption: "Appearance: Choose a theme that suits your preferences.",
+          label: "Create Account",
+          caption: "Create Account: Set up your habit-tracking profile.",
+        },
+        {
+          src: "/images/projects/didt/showcase-v4-regional-setup.webp",
+          alt: "Regional setup with recommended date format and customization",
+          platform: "showcase",
+          label: "Regional Setup",
+          caption: "Regional Setup: Choose your preferred date format.",
+        },
+        {
+          src: "/images/projects/didt/showcase-v4-regional-preferences.webp",
+          alt: "Date format settings showing order and separator options",
+          platform: "showcase",
+          label: "Date Format",
+          caption: "Regional Preferences: Change date order and separators.",
+        },
+        {
+          src: "/images/projects/didt/showcase-v4-appearance.webp",
+          alt: "Light-mode Appearance settings showing available themes",
+          platform: "showcase",
+          label: "Appearance",
+          caption: "Appearance: Choose your preferred theme.",
         },
       ],
     },
