@@ -316,6 +316,12 @@ export const projects: Project[] = [
 
     media: {
       cover: "/images/projects/portfolio-current-home-cover.png",
+      demoVideo: "/videos/projects/portfolio-redesign-walkthrough.mp4",
+      poster: "/images/projects/portfolio-redesign-walkthrough-poster.jpg",
+      demoVideoHeading: "Portfolio Walkthrough",
+      demoVideoLayout: "landscape",
+      demoVideoDescription:
+        "A recorded walkthrough of the redesigned Portfolio, including project discovery, the DIDT case study and development history, skills, writing, theme changes, and responsive navigation.",
       screenshots: [
         {
           src: "/images/projects/portfolio-current-home-full.png",
@@ -349,6 +355,12 @@ export const projects: Project[] = [
     resourceNotice: undefined,
 
     resources: [
+      {
+        type: "demo",
+        label: "Demo",
+        href: "/projects/portfolio#project-demo",
+        public: true,
+      },
       {
         type: "github",
         label: "Repository",

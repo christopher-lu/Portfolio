@@ -872,3 +872,25 @@ The captures are not evidence of hosted Backend acceptance or production release
 Rerun source checks, production build, dependency audits, local asset and route
 checks, and the carousel's mouse, keyboard, fullscreen and responsive acceptance
 before scoped review-branch delivery. Hosted preview acceptance remains separate.
+
+## Checkpoint 4/4 — Portfolio Walkthrough and Historical Carousel Labels (December 28, 2026)
+
+- The approved focused V3 Portfolio tour was captured from the local production
+  build at review commit `29155a58235967322151e31d319a738b60e5240c`.
+  The source recording included the local homepage grammar correction. It covers
+  nine selected desktop routes, one current DIDT carousel interaction, the
+  previous DIDT release, and a short responsive home/menu segment.
+- Integrate the original approved 120.9-second silent H.264 recording and its
+  authentic poster as new Portfolio assets. The video is 1600 × 900 (16:9),
+  25 fps; mobile footage remains centered in the landscape frame without
+  stretching. The shared landscape player uses a 16:9 frame. The DIDT app
+  recordings retain their portrait presentation, source and poster.
+- The earlier DIDT release receives seven descriptive selector labels and
+  corresponding accessible names only. Its historical screenshot URLs,
+  captions, order, original demo, poster, and engineering content are preserved.
+  This is a presentation-metadata improvement, not a historical content refresh.
+  The approved recording predates the historical selector-label improvement.
+- The integration guard validates the source capture manifest, actual encoded
+  dimensions, media hashes, rendered labels, local playback, and preserved
+  original media. The new DIDT recording and final hosted release acceptance
+  remain pending; no production release is implied.

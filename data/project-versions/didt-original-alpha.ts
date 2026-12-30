@@ -137,6 +137,7 @@ const originalDidtProject: Project = {
         src: "/images/projects/didt/showcase-v3-today-overview.webp",
         alt: "DIDT Today dashboard showing scheduled habits and daily progress",
         platform: "showcase",
+        label: "Today",
         caption:
           "Daily Progress: Check scheduled habits and see progress at a glance.",
       },
@@ -144,6 +145,7 @@ const originalDidtProject: Project = {
         src: "/images/projects/didt/showcase-v3-flexible-tracking.webp",
         alt: "DIDT tracking options for check-off and quantity-based habits",
         platform: "showcase",
+        label: "Tracking",
         caption:
           "Flexible Tracking: Check habits off or record quantities, customize units and tap increments, and keep priorities in view.",
       },
@@ -151,27 +153,31 @@ const originalDidtProject: Project = {
         src: "/images/projects/didt/showcase-v3-history-calendar.webp",
         alt: "DIDT history calendar with completed habits and a progress summary",
         platform: "showcase",
+        label: "Calendar",
         caption:
           "History & Insights: Explore past check-ins and patterns over time.",
       },
       {
         src: "/images/projects/didt/showcase-v3-create-habit.webp",
-        alt: "DIDT habit creation screen with category, priority, and scheduling options",
+        alt: "DIDT Create Habit screen with category, priority, and scheduling options",
         platform: "showcase",
+        label: "Create Habit",
         caption:
           "Create a Habit: Set up a routine with the schedule and tracking options that fit your goal.",
       },
       {
         src: "/images/projects/didt/showcase-v3-sign-in.webp",
-        alt: "DIDT sign-in screen",
+        alt: "DIDT Sign In screen",
         platform: "showcase",
+        label: "Sign In",
         caption:
           "Sign In: Return to your routines with a straightforward sign-in experience.",
       },
       {
         src: "/images/projects/didt/showcase-v3-create-account.webp",
-        alt: "DIDT account registration screen",
+        alt: "DIDT Create Account registration screen",
         platform: "showcase",
+        label: "Create Account",
         caption:
           "Create Account: Set up an account to begin tracking your habits.",
       },
@@ -179,6 +185,7 @@ const originalDidtProject: Project = {
         src: "/images/projects/didt/showcase-v3-appearance.webp",
         alt: "DIDT appearance settings showing available themes",
         platform: "showcase",
+        label: "Appearance",
         caption: "Appearance: Choose a theme that suits your preferences.",
       },
     ],

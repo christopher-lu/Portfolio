@@ -41,7 +41,7 @@ export default function ProjectDemoVideo({
         className={
           layout === "portrait"
             ? "mx-auto block h-auto max-h-[720px] w-auto max-w-full rounded-2xl border border-[var(--border)] bg-black object-contain"
-            : "max-h-[600px] w-full rounded-2xl border border-[var(--border)] bg-black object-contain"
+            : "mx-auto block aspect-video h-auto w-full max-w-[1066px] rounded-2xl border border-[var(--border)] bg-black object-contain"
         }
       >
         <source src={src} type="video/mp4" />
